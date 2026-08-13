@@ -1,0 +1,6 @@
+.next/
+out/
+node_modules/
+src/data/*.json
+content/ai_analysis.json
+package-lock.json

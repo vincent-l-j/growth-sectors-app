@@ -1,0 +1,4 @@
+# Only needed to regenerate src/data/*.json from the workbook.
+# The Next build does not need Python at all.
+openpyxl==3.1.5
+pandas==2.3.1

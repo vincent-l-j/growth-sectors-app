@@ -1,0 +1,46 @@
+name: App Platform Production
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  # Deploys are gated on CI passing. The sample workflows this was modelled on
+  # trigger straight off `push: main`, which means a red build still ships.
+  # Re-running the checks here is cheaper than the alternative.
+  verify:
+    name: Verify
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - run: npm run verify
+
+  deploy:
+    name: deploy-production
+    needs: verify
+    runs-on: ubuntu-latest
+    environment: prod
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0 # v7.0.0
+      - name: Deploy to App Platform
+        uses: digitalocean/app_action/deploy@cc55bc9b848d25f9c1c9f831cf843fbab3fbfb15 # v2.0.11
+        with:
+          app_name: future-growth-production
+          # Passing the spec means the repo is the source of truth. Without it
+          # the action deploys against whatever spec is currently stored in
+          # DigitalOcean, which drifts the moment anyone edits it in the console.
+          app_spec_location: ./.do/app.yaml
+          token: ${{ secrets.PROD_DO_ACCESS_TOKEN }}
