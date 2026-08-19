@@ -1,4 +1,4 @@
-"""Build src/data/analysis.json — the two per-cluster narrative blurbs.
+"""Build src/data/analysis.json — the two per-unit narrative blurbs.
 
 Two sources are supported and the site labels them differently:
 
@@ -9,7 +9,8 @@ Two sources are supported and the site labels them differently:
                       API, run once at build time, output committed to the repo
                       and reviewed before publishing.
 
-There is deliberately no runtime API call. See README.
+Either way the text is pre-generated and the site never labels it as a live
+model call. There is deliberately no runtime API call. See README.
 
 Run:  npm run data:build   (or: python scripts/build_analysis.py)
 """
@@ -23,142 +24,170 @@ OUT = DATA / "analysis.json"
 
 
 def load_data():
-    return json.loads((DATA / "clusters.json").read_text())
+    return json.loads((DATA / "opportunities.json").read_text())
 
 
 BANDW = ["very weak", "weak", "moderate", "strong", "very strong"]
-LABELS = {"research": "research foundations", "invention": "commercial translation",
-          "industry": "industrial alignment", "complexity": "economic complexity",
-          "demand": "global demand"}
+QUINTILE = ["bottom quintile", "second quintile", "middle quintile",
+            "fourth quintile", "top quintile"]
+TURNOVER = {"S": "under A$1bn", "M": "about A$1-5bn", "L": "about A$5-15bn",
+            "XL": "above A$15bn", "L→XL": "straddling A$5-15bn and A$15bn+"}
 
 
 def ordinal_band(b):
     return BANDW[b] if b is not None else "unscored"
 
 
-def capability_blurb(c, n):
-    s = c["scores"]
-    got = {k: s[k]["value"] for k in LABELS if s[k]["value"] is not None}
+def or_list(items):
+    """"a", "a or b", "a, b or c" — four items joined by "or" four times reads badly."""
+    if len(items) <= 1:
+        return "".join(items)
+    return f"{', '.join(items[:-1])} or {items[-1]}"
+
+
+def capability_blurb(u, labels, scored):
+    s = u["scores"]
     parts = []
 
-    rank = c["rank"]
-    if rank <= 15:
-        parts.append(f"Ranked {rank} of {n} on the composite — top of the field.")
-    elif rank <= n * 0.25:
-        parts.append(f"Ranked {rank} of {n} — upper quartile.")
-    elif rank <= n * 0.6:
-        parts.append(f"Ranked {rank} of {n} — mid-field.")
-    else:
-        parts.append(f"Ranked {rank} of {n} — lower part of the field.")
-
-    if got:
-        hi = max(got, key=got.get)
-        lo = min(got, key=got.get)
+    if u["level"] == "wider":
         parts.append(
-            f"Its strongest pillar is {LABELS[hi]} at {got[hi]:.2f}, which is "
-            f"{ordinal_band(s[hi]['band'])} relative to the rest of the set — note that these "
-            f"scores are already normalised, so read the position, not the decimal. Its weakest "
-            f"is {LABELS[lo]} at {got[lo]:.2f}"
-            + (f", though that is still {ordinal_band(s[lo]['band'])} relative to the set."
-               if (s[lo]['band'] or 0) >= 3
-               else f" ({ordinal_band(s[lo]['band'])}).")
+            "The source names this as a growth area but leaves it outside the 87-domain "
+            "taxonomy, so it carries no pillar scores and cannot be ranked against the rest "
+            "of the set. Everything below is structural, not scored."
         )
+    else:
+        rank, n = u["rank"], scored
+        if rank is None:
+            parts.append("No emergence score could be computed for this row.")
+        elif rank <= max(1, round(n * 0.15)):
+            parts.append(f"Ranked {rank} of {n} on the emergence score — top 15%.")
+        elif rank <= n / 3:
+            parts.append(f"Ranked {rank} of {n} — top third.")
+        elif rank <= n * 2 / 3:
+            parts.append(f"Ranked {rank} of {n} — middle of the field.")
+        else:
+            parts.append(f"Ranked {rank} of {n} — bottom third.")
 
-    # The gap that matters most in this dataset: research that does not become IP.
-    r, i = s["research"]["value"], s["invention"]["value"]
-    if r is not None and i is not None:
-        if s["research"]["band"] is not None and s["invention"]["band"] is not None:
-            if s["research"]["band"] >= 3 and s["invention"]["band"] <= 1:
+        got = {k: s[k]["value"] for k in labels if s[k]["value"] is not None}
+        if got:
+            hi = max(got, key=got.get)
+            lo = min(got, key=got.get)
+            tail = (
+                f", though that is still {ordinal_band(s[lo]['band'])} relative to the set."
+                if (s[lo]["band"] or 0) >= 3
+                else f" ({ordinal_band(s[lo]['band'])})."
+            )
+            parts.append(
+                f"Its strongest pillar is {labels[hi]} at {got[hi]:.2f}, which is "
+                f"{ordinal_band(s[hi]['band'])} relative to the rest of the set — note that "
+                f"these scores are already normalised, so read the position, not the decimal. "
+                f"Its weakest is {labels[lo]} at {got[lo]:.2f}{tail}"
+            )
+
+        missing = [labels[k] for k in labels if s[k]["value"] is None]
+        if missing:
+            parts.append(
+                "No score is published for " + or_list(missing) + ", so the emergence "
+                "score is the mean of the pillars that do carry one."
+            )
+
+        # The gap that matters most in this dataset: research that does not become IP.
+        rb, ib = s["research"]["band"], s["invention"]["band"]
+        if rb is not None and ib is not None:
+            if rb >= 3 and ib <= 1:
                 parts.append(
-                    "Research is emerging faster than it is being converted into protectable IP. "
-                    "That gap is where value leaks to whoever commercialises first."
+                    "Research is emerging faster than it is being converted into protectable "
+                    "IP. That gap is where value leaks to whoever commercialises first."
                 )
-            elif s["invention"]["band"] >= 3 and s["research"]["band"] <= 1:
+            elif ib >= 3 and rb <= 1:
                 parts.append(
                     "Patent activity outruns research emergence, which usually means the IP is "
                     "being generated against an established rather than a growing knowledge base."
                 )
 
-    ind, cx = s["industry"]["value"], s["complexity"]["value"]
-    if ind is not None and cx is not None and s["complexity"]["band"] is not None:
-        if s["complexity"]["band"] >= 3 and s["industry"]["band"] is not None and s["industry"]["band"] <= 1:
+        cb, indb = s["complexity"]["band"], s["industry"]["band"]
+        if cb is not None and indb is not None and cb >= 3 and indb <= 1:
             parts.append(
-                "Economic complexity is high but industrial alignment is not — the capability is "
+                "Competitiveness is high but industrial alignment is not — the capability is "
                 "sophisticated and Australian industry is not currently organised to use it."
             )
 
-    if c["scores"]["attractiveness"]["value"] is None:
+    if u["subdomains"]:
+        n_sub, n_dom = len(u["subdomains"]), len(u["domains"])
+        best = u["subdomains"][0]
         parts.append(
-            "No composite score is published for this cluster in the source, so its rank is not "
-            "backed by the same calculation as the others. Treat the position as indicative."
-        )
-    if c["dataNote"]:
-        parts.append("The source flags a column-alignment problem in this row; verify before use.")
-    if not c["inDomainTaxonomy"]:
-        parts.append(
-            "This cluster sits outside the 87-domain taxonomy, so it carries no sector "
-            "classification or size-of-prize band."
+            f"Built from {n_dom} domain{'s' if n_dom != 1 else ''} and {n_sub} research "
+            f"cluster{'s' if n_sub != 1 else ''}, the highest-placed being "
+            f"{best['name']} at {best['publishedRank']} on the source's own 1-146 ranking."
         )
 
     return " ".join(parts)
 
 
-def market_blurb(c):
-    s = c["scores"]
-    f = c["flags"]
+def market_blurb(u, demand_n):
+    s = u["scores"]
     parts = []
 
     d = s["demand"]["value"]
     if d is None:
-        parts.append("No global demand score is published for this cluster.")
+        parts.append("No global demand score is published at this level.")
     else:
         db = s["demand"]["band"]
-        where = ["bottom quintile", "second quintile", "middle quintile",
-                 "fourth quintile", "top quintile"][db]
+        where = QUINTILE[db]
         if db >= 4:
             parts.append(
-                f"Global demand scores {d:.2f}, the {where} of the 136 clusters that carry a "
-                "demand score. Demand is not the binding constraint here."
+                f"Global demand scores {d:.2f}, the {where} of the {demand_n} scored rows. "
+                "Demand is not the binding constraint here."
             )
         elif db == 3:
-            parts.append(f"Global demand scores {d:.2f}, the {where} of 136 scored clusters — "
-                         "above the median but not a standout.")
+            parts.append(f"Global demand scores {d:.2f}, the {where} of {demand_n} scored rows "
+                         "— above the median but not a standout.")
         elif db == 2:
-            parts.append(f"Global demand scores {d:.2f}, the {where} of 136 scored clusters. "
+            parts.append(f"Global demand scores {d:.2f}, the {where} of {demand_n} scored rows. "
                          "The pull exists but is not decisive on its own.")
         else:
-            parts.append(f"Global demand scores {d:.2f}, the {where} of 136 scored clusters. "
+            parts.append(f"Global demand scores {d:.2f}, the {where} of {demand_n} scored rows. "
                          "Any case here has to rest on something other than market pull.")
 
-    arch = c["archetype"]
-    parts.append("The source classifies this cluster " + c["flags"]["code"] +
-                 " on its three-flag screen. " + arch["text"])
+    if u["flags"]:
+        parts.append(
+            f"The source classifies the underlying capability {u['flags']['code']} on its "
+            f"three-flag screen. {u['archetype']['text']}"
+        )
 
-    if c["size"]:
-        base = c["size"].replace("\u2020", "")
-        dagger = "\u2020" in c["size"]
-        band = {"S": "under A$1bn", "M": "about A$1-5bn", "L": "about A$5-15bn",
-                "XL": "above A$15bn", "L\u2192XL": "straddling A$5-15bn and A$15bn+"}.get(base)
+    if u["size"]:
+        base = u["size"].replace("†", "")
+        band = TURNOVER.get(base)
         if band:
             note = (" This band was inferred by the workbook rather than sized in the original "
-                    "report." if dagger else "")
-            parts.append(f"Indicative annual Australian turnover at a ten-year horizon: {band}.{note}")
+                    "report." if "†" in u["size"] else "")
+            parts.append(
+                f"Indicative annual Australian turnover at a ten-year horizon: {band}.{note}"
+            )
+    if u["priority"]:
+        parts.append("The source places this in its priority cohort.")
 
-    if c["opportunity"]:
-        parts.append(f"Mapped to the '{c['opportunity']}' opportunity, where pillar scores are "
-                     "taken as the maximum across grouped clusters.")
+    if u["level"] == "opportunity":
+        parts.append("Pillar scores here are the maximum across the grouped domains, so they "
+                     "read higher than any single domain would on its own.")
+    elif u["level"] == "wider":
+        parts.append("With no pillar scores and no size band, this row is a pointer to a market "
+                     "the source thought worth naming, not a scored candidate.")
 
     return " ".join(parts)
 
 
 def main():
     data = load_data()
-    n = len(data["clusters"])
+    labels = {p["key"]: p["label"].lower() for p in data["pillars"]}
+    scored = data["counts"]["emergence"]
+    demand_n = data["counts"]["demand"]
+
     out = {}
-    for c in data["clusters"]:
-        out[c["id"]] = {
-            "capability": {"source": "derived", "text": capability_blurb(c, n)},
-            "market": {"source": "derived", "text": market_blurb(c)},
+    for u in data["units"]:
+        out[u["id"]] = {
+            "capability": {"source": "derived", "text": capability_blurb(u, labels, scored)},
+            "market": {"source": "derived", "text": market_blurb(u, demand_n)},
         }
 
     # Preserve any AI-generated text already produced and reviewed.
@@ -166,16 +195,17 @@ def main():
     kept = 0
     if ai_path.exists():
         ai = json.loads(ai_path.read_text())
-        for cid, blocks in ai.items():
-            if cid in out:
+        for uid, blocks in ai.items():
+            if uid in out:
                 for k in ("capability", "market"):
                     if blocks.get(k, {}).get("text"):
-                        out[cid][k] = {"source": "ai", "text": blocks[k]["text"],
+                        out[uid][k] = {"source": "ai", "text": blocks[k]["text"],
                                        "reviewed": blocks[k].get("reviewed", False)}
                         kept += 1
 
     OUT.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n")
-    print(f"wrote {OUT} ({OUT.stat().st_size/1024:.0f} KB) — {kept} AI blocks carried over")
+    print(f"wrote {OUT} ({OUT.stat().st_size/1024:.0f} KB, {len(out)} units) "
+          f"— {kept} AI blocks carried over")
 
 
 if __name__ == "__main__":

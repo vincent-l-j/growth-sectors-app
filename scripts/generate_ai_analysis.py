@@ -1,4 +1,4 @@
-"""Generate the two narrative blurbs per cluster ONCE, at build time.
+"""Generate the two narrative blurbs per sector ONCE, at build time.
 
 Why this is a script and not a fetch() in the page
 --------------------------------------------------
@@ -11,18 +11,18 @@ architecture problem, and it does not have a fix that survives publication:
   * routing through your own proxy fixes the key leak and replaces it with an
     open bill — every page view of every card costs money, and a scraper
     costs a lot of money.
-  * the text would differ between two people looking at the same cluster on
+  * the text would differ between two people looking at the same sector on
     the same day, on a site whose entire purpose is a stable reference.
-  * nobody can review 292 blurbs that do not exist until someone loads them.
+  * nobody can review 180 blurbs that do not exist until someone loads them.
 
 So: generate once, read the output, commit it, ship static files.
 
 Usage
 -----
     export ANTHROPIC_API_KEY=sk-ant-...
-    python scripts/generate_ai_analysis.py                # all clusters
+    python scripts/generate_ai_analysis.py                # all 90 sectors
     python scripts/generate_ai_analysis.py --limit 5      # cheap dry run
-    python scripts/generate_ai_analysis.py --only coral-and-marine-ecosystems-studies
+    python scripts/generate_ai_analysis.py --only critical-minerals-green-metals
     python scripts/build_analysis.py                      # fold into analysis.js
 
 Output goes to content/ai_analysis.json with reviewed=false on every block.
@@ -43,7 +43,7 @@ MODEL = "claude-sonnet-4-6"
 API = "https://api.anthropic.com/v1/messages"
 
 SYSTEM = """You are writing short analytical notes for a public dashboard of Australian \
-research clusters. A policy analyst or an investor is the reader.
+growth sectors. A policy analyst or an investor is the reader.
 
 Hard rules:
 - Use ONLY the scores and metadata given in the user message. Do not introduce any \
@@ -51,19 +51,19 @@ Australian statistic, dollar figure, company, program or policy that is not in t
 - You may use general world knowledge about what the research field is and where the \
 international market for it is heading. Keep such claims general and hedged; never state a \
 specific market size, growth rate, or Australian market share.
-- Scores are normalised 0-1 within this set of 146 clusters. A raw decimal means nothing on \
-its own; always reason from the quintile position given to you, not the decimal.
+- Scores are normalised 0-1 within this set of 81 scored sectors. A raw decimal means nothing \
+on its own; always reason from the quintile position given to you, not the decimal.
 - No hype. No "poised to", "rapidly growing", "game-changing", "unlock". No rhetorical \
-questions. No opening restatement of the cluster name.
+questions. No opening restatement of the sector name.
 - If the data is thin or flagged, say so plainly instead of writing around it.
 - Australian English. Plain sentences. Present tense.
 
 Return ONLY a JSON object, no markdown fence, no preamble:
 {"capability": "...", "market": "..."}
 
-capability: 60-90 words. What the five pillar scores say about this cluster's position — \
-where it is strong, where it is weak, and what the gap between pillars implies. This is a \
-reading of the numbers, so it must be specific to these numbers.
+capability: 60-90 words. What the four supply-side pillar scores say about this sector's \
+position — where it is strong, where it is weak, and what the gap between pillars implies. \
+This is a reading of the numbers, so it must be specific to these numbers.
 
 market: 60-90 words. What the demand picture ahead looks like for this field \
 internationally, and what the three-flag classification implies about whether Australia is \
@@ -71,7 +71,7 @@ positioned to serve it. General on the field, specific on the flags."""
 
 
 def load_data():
-    return json.loads((ROOT / "src" / "data" / "clusters.json").read_text())
+    return json.loads((ROOT / "src" / "data" / "opportunities.json").read_text())
 
 
 def prompt_for(c, data):
@@ -85,39 +85,52 @@ def prompt_for(c, data):
                 f"(rank {s['rank']} of {data['counts'][key]})")
 
     lines = [
-        f"Cluster: {c['name']}",
+        f"Sector: {c['name']}",
+        f"Level: {c['level']}",
         f"What it covers: {c['definition'] or '(no definition supplied)'}",
-        f"Overall rank: {c['rank']} of {len(data['clusters'])}",
-        line("attractiveness", "Composite attractiveness"),
-        "Pillars:",
     ]
+    if c["rank"]:
+        lines.append(f"Emergence rank: {c['rank']} of {data['counts']['emergence']} scored rows")
+    lines.append(line("emergence", "Sector emergence score (the mean of the four pillars, "
+                                   "computed by the site, not published)"))
+    lines.append("Pillars:")
     lines += [line(p["key"], p["label"]) for p in data["pillars"]]
-    f = c["flags"]
-    lines.append(
-        f"Three-flag screen: {f['code']} — research emerging: "
-        f"{'yes' if f['research'] else 'no'}; industrial/IP capability present: "
-        f"{'yes' if f['capability'] else 'no'}; global demand signal: "
-        f"{'yes' if f['demand'] else 'no'}. Named '{c['archetype']['name']}'."
-    )
-    if c["sector"]:
-        lines.append(f"Sector: {c['sector']}")
+    lines.append(line("demand", data["demand"]["label"]))
+    f = c["flags"] or {}
+    if f:
+        lines.append(
+            f"Three-flag screen of the underlying capability: {f['code']} — research "
+            f"emerging: {'yes' if f['research'] else 'no'}; industrial/IP capability "
+            f"present: {'yes' if f['capability'] else 'no'}; global demand signal: "
+            f"{'yes' if f['demand'] else 'no'}. Named '{c['archetype']['name']}'."
+        )
+    if c["sectors"]:
+        lines.append("Major sector: " + ", ".join(c["sectors"]))
     if c["size"]:
         sd = data["sizeDefs"].get(c["size"].replace("\u2020", ""), {})
         dag = " (band inferred by the workbook, not sized in the original report)" \
             if "\u2020" in c["size"] else ""
         lines.append(f"Size of prize: {c['size']} — {sd.get('turnover', 'unknown')}{dag}")
-    if c["opportunity"]:
-        lines.append(f"Mapped opportunity: {c['opportunity']} (pillar scores taken as the "
-                     f"max across grouped clusters, so they read high)")
+    if c["domains"]:
+        lines.append("Constituent domains: " + "; ".join(c["domains"]))
+    if c["subdomains"]:
+        lines.append("Constituent research clusters: " + "; ".join(
+            f"{s['name']} (published rank {s['publishedRank']})" for s in c["subdomains"][:8]
+        ))
     if c["themes"]:
         lines.append("Cross-cutting themes: " + ", ".join(c["themes"]))
     caveats = []
-    if c["scores"]["attractiveness"]["value"] is None:
-        caveats.append("ranked but no composite score published")
-    if c["dataNote"]:
-        caveats.append("source flags a possible column-alignment error in this row")
-    if not c["inDomainTaxonomy"]:
-        caveats.append("outside the 87-domain taxonomy: no sector or size band")
+    if c["level"] == "opportunity":
+        caveats.append("pillar scores are the maximum across the grouped domains, so they read "
+                       "higher than any single domain would")
+    if c["level"] == "wider":
+        caveats.append("outside the 87-domain taxonomy: no pillar scores and no size band")
+    if c["scores"]["emergence"]["value"] is not None:
+        caveats.append("the emergence score is this site's own mean of the four pillars; the "
+                       "source publishes no composite at this level")
+    unscored = [p["label"] for p in data["pillars"] if c["scores"][p["key"]]["value"] is None]
+    if unscored:
+        caveats.append("no score published for " + ", ".join(unscored))
     if caveats:
         lines.append("Caveats that must be reflected: " + "; ".join(caveats))
     return "\n".join(lines)
@@ -156,8 +169,8 @@ def call(key, text, retries=4):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--limit", type=int, default=0, help="stop after N clusters")
-    ap.add_argument("--only", action="append", default=[], help="cluster id (repeatable)")
+    ap.add_argument("--limit", type=int, default=0, help="stop after N sectors")
+    ap.add_argument("--only", action="append", default=[], help="unit id (repeatable)")
     ap.add_argument("--force", action="store_true", help="regenerate blocks that already exist")
     args = ap.parse_args()
 
@@ -169,19 +182,19 @@ def main():
     data = load_data()
     existing = json.loads(OUT.read_text()) if OUT.exists() else {}
 
-    targets = [c for c in data["clusters"]
+    targets = [c for c in data["units"]
                if (not args.only or c["id"] in args.only)
                and (args.force or c["id"] not in existing)]
     if args.limit:
         targets = targets[:args.limit]
 
-    print(f"{len(targets)} clusters to generate ({len(existing)} already done)")
+    print(f"{len(targets)} sectors to generate ({len(existing)} already done)")
     done = 0
     for c in targets:
         print(f"[{done + 1}/{len(targets)}] {c['name']}")
         res = call(key, prompt_for(c, data))
         if res is None:
-            print("    FAILED — leaving the derived text in place for this cluster")
+            print("    FAILED — leaving the derived text in place for this sector")
             continue
         existing[c["id"]] = {
             "capability": {"text": res["capability"].strip(), "reviewed": False},

@@ -1,17 +1,29 @@
 import type { Flags } from "@/lib/types";
 
 /**
- * The signature element: the source workbook's own three-flag screen, drawn as
- * three filled-or-hollow squares. It appears in the list, on each card and as a
- * filter control, so the same mark means the same thing everywhere. Reading the
- * pattern is faster than reading six decimals when three cards sit side by side.
+ * The source workbook's own three-flag screen, drawn as three filled-or-hollow
+ * squares. It sits inside the policy prescription and doubles as the filter
+ * control, so the same mark means the same thing in both places. Reading the
+ * pattern is faster than reading the code.
+ *
+ * Wider-set rows were never put through the screen, hence the null case.
  */
-export default function FlagStamp({ flags, large = false }: { flags: Flags; large?: boolean }) {
+export default function FlagStamp({
+  flags,
+  large = false,
+}: {
+  flags: Flags | null;
+  large?: boolean;
+}) {
+  if (!flags) return null;
   const label =
     `Research ${flags.research ? "emerging" : "not emerging"}, ` +
     `capability ${flags.capability ? "present" : "absent"}, ` +
     `demand ${flags.demand ? "present" : "absent"} (code ${flags.code})`;
-  const title = `R${flags.research ? "\u2713" : "\u2717"} C${flags.capability ? "\u2713" : "\u2717"} D${flags.demand ? "\u2713" : "\u2717"}`;
+  const title =
+    `R${flags.research ? "✓" : "✗"} ` +
+    `C${flags.capability ? "✓" : "✗"} ` +
+    `D${flags.demand ? "✓" : "✗"}`;
   return (
     <span
       className={`stamp${large ? " stamp--lg" : ""}`}

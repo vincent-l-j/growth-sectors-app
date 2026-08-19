@@ -17,7 +17,7 @@ export default function Masthead({ compact = false }: { compact?: boolean }) {
           <div className="masthead-actions">
             {compact && (
               <Link className="btn" href="/">
-                Back to all clusters
+                Back to all sectors
               </Link>
             )}
             <button

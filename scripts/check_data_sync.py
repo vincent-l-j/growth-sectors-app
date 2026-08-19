@@ -3,7 +3,7 @@
 The generated data is committed so that `npm ci && npm run build` works without
 Python, pandas or the workbook. That convenience is only safe if something
 notices when the two drift apart — for example when someone edits
-content_seed.py and forgets to rebuild, or hand-patches clusters.json.
+content_seed.py and forgets to rebuild, or hand-patches opportunities.json.
 
 Run:  npm run data:check
 """
@@ -15,7 +15,7 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TARGETS = ["src/data/clusters.json", "src/data/analysis.json"]
+TARGETS = ["src/data/opportunities.json", "src/data/analysis.json"]
 # Regenerated on every run, so it is never evidence of a real change.
 VOLATILE = {"generated"}
 

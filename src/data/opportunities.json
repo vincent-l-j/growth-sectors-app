@@ -1,0 +1,7425 @@
+{
+ "generated": "2026-08-19",
+ "units": [
+  {
+   "id": "neuroscience-brain-health-neurotech",
+   "name": "Neuroscience, brain health & neurotech",
+   "level": "opportunity",
+   "definition": "Brain health services, neurological therapeutics and neural interface devices. End markets include hospital neurology and psychiatry services, device manufacturers and clinical trial sponsors.",
+   "size": "L",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Health & Medical Technology",
+    "ICT & Digital Technology"
+   ],
+   "domains": [
+    "EEG and Brain-Computer Interfaces",
+    "Neuroscience and Neuropharmacology Research",
+    "Schizophrenia research and treatment"
+   ],
+   "subdomains": [
+    {
+     "name": "Magnesium in Health and Disease",
+     "publishedRank": 13
+    },
+    {
+     "name": "Anomaly Detection Techniques and Applications",
+     "publishedRank": 15
+    },
+    {
+     "name": "EEG and Brain-Computer Interfaces",
+     "publishedRank": 16
+    },
+    {
+     "name": "Liver Disease Diagnosis and Treatment",
+     "publishedRank": 17
+    },
+    {
+     "name": "Schizophrenia research and treatment",
+     "publishedRank": 24
+    },
+    {
+     "name": "Neuroscience and Neuropharmacology Research",
+     "publishedRank": 34
+    },
+    {
+     "name": "Advanced Image and Video Retrieval Techniques",
+     "publishedRank": 44
+    },
+    {
+     "name": "Hormonal Regulation and Hypertension",
+     "publishedRank": 67
+    }
+   ],
+   "themes": [
+    "Ageing & chronic disease",
+    "Artificial intelligence & machine learning",
+    "Defence-adjacent capability",
+    "Digital health",
+    "Medical devices & diagnostics",
+    "Mental health & neuroscience",
+    "Sovereign compute & cyber"
+   ],
+   "rank": 1,
+   "scores": {
+    "complexity": {
+     "value": 0.95,
+     "band": 4,
+     "rank": 5
+    },
+    "research": {
+     "value": 0.31,
+     "band": 4,
+     "rank": 4
+    },
+    "industry": {
+     "value": 0.67,
+     "band": 3,
+     "rank": 22
+    },
+    "invention": {
+     "value": 0.84,
+     "band": 4,
+     "rank": 4
+    },
+    "demand": {
+     "value": 0.44,
+     "band": 4,
+     "rank": 16
+    },
+    "emergence": {
+     "value": 0.693,
+     "band": 4,
+     "rank": 1
+    }
+   },
+   "flags": {
+    "code": "111",
+    "research": true,
+    "capability": true,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Scale",
+    "text": "Emerging research, existing industrial capability and global demand all register. This is the only combination where the case does not depend on fixing something first."
+   }
+  },
+  {
+   "id": "critical-minerals-green-metals",
+   "name": "Critical minerals & green metals",
+   "level": "opportunity",
+   "definition": "Extraction, refining and midstream processing of battery and critical minerals, plus green metal production. End markets include cell and cathode manufacturers, grid-scale storage integrators and offshore refiners seeking non-concentrated supply.",
+   "size": "XL",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Engineering & Infrastructure"
+   ],
+   "domains": [
+    "Advancements in Battery Materials",
+    "High-pressure geophysics and materials"
+   ],
+   "subdomains": [
+    {
+     "name": "Advancements in Battery Materials",
+     "publishedRank": 20
+    },
+    {
+     "name": "Photonic and Optical Devices",
+     "publishedRank": 27
+    },
+    {
+     "name": "High-pressure geophysics and materials",
+     "publishedRank": 30
+    },
+    {
+     "name": "Perovskite Materials and Applications",
+     "publishedRank": 37
+    },
+    {
+     "name": "Extraction and Separation Processes",
+     "publishedRank": 59
+    },
+    {
+     "name": "Advanced Chemical Physics Studies",
+     "publishedRank": 77
+    },
+    {
+     "name": "Material Dynamics and Properties",
+     "publishedRank": 101
+    },
+    {
+     "name": "Advanced Sensor and Energy Harvesting Materials",
+     "publishedRank": 105
+    },
+    {
+     "name": "Membrane Separation Technologies",
+     "publishedRank": 121
+    }
+   ],
+   "themes": [
+    "Clean energy & grid",
+    "Critical minerals & battery supply chain",
+    "Defence-adjacent capability",
+    "Mining & resources",
+    "Quantum technology",
+    "Semiconductors & microelectronics",
+    "Space & advanced instrumentation",
+    "Water & environment technology"
+   ],
+   "rank": 2,
+   "scores": {
+    "complexity": {
+     "value": 0.84,
+     "band": 4,
+     "rank": 12
+    },
+    "research": {
+     "value": 0.28,
+     "band": 4,
+     "rank": 6
+    },
+    "industry": {
+     "value": 0.72,
+     "band": 3,
+     "rank": 16
+    },
+    "invention": {
+     "value": 0.85,
+     "band": 4,
+     "rank": 2
+    },
+    "demand": {
+     "value": 0.35,
+     "band": 3,
+     "rank": 26
+    },
+    "emergence": {
+     "value": 0.673,
+     "band": 4,
+     "rank": 2
+    }
+   },
+   "flags": {
+    "code": "111",
+    "research": true,
+    "capability": true,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Scale",
+    "text": "Emerging research, existing industrial capability and global demand all register. This is the only combination where the case does not depend on fixing something first."
+   }
+  },
+  {
+   "id": "chemical-synthesis-and-analysis",
+   "name": "Chemical Synthesis and Analysis",
+   "level": "domain",
+   "definition": "Synthetic organic and inorganic chemistry with the analytical methods that support it.",
+   "size": "L†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Chemistry & Chemical Engineering"
+   ],
+   "domains": [
+    "Chemical Synthesis and Analysis"
+   ],
+   "subdomains": [
+    {
+     "name": "Chemical Synthesis and Analysis",
+     "publishedRank": 96
+    }
+   ],
+   "themes": [],
+   "rank": 3,
+   "scores": {
+    "complexity": {
+     "value": 1.0,
+     "band": 4,
+     "rank": 1
+    },
+    "research": {
+     "value": 0.02,
+     "band": 0,
+     "rank": 62
+    },
+    "industry": {
+     "value": 0.89,
+     "band": 4,
+     "rank": 3
+    },
+    "invention": {
+     "value": 0.7,
+     "band": 4,
+     "rank": 12
+    },
+    "demand": {
+     "value": 0.11,
+     "band": 0,
+     "rank": 66
+    },
+    "emergence": {
+     "value": 0.653,
+     "band": 4,
+     "rank": 3
+    }
+   },
+   "flags": {
+    "code": "010",
+    "research": false,
+    "capability": true,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Defend",
+    "text": "An industrial base exists without emerging research or demand growth. The question is retention, not expansion."
+   }
+  },
+  {
+   "id": "aluminum-alloys-composites-properties",
+   "name": "Aluminum Alloys Composites Properties",
+   "level": "domain",
+   "definition": "Aluminium alloy metallurgy, composites, forming and joining behaviour.",
+   "size": "L†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Engineering & Infrastructure"
+   ],
+   "domains": [
+    "Aluminum Alloys Composites Properties"
+   ],
+   "subdomains": [
+    {
+     "name": "Aluminum Alloys Composites Properties",
+     "publishedRank": 140
+    }
+   ],
+   "themes": [
+    "Critical minerals & battery supply chain",
+    "Defence-adjacent capability"
+   ],
+   "rank": 4,
+   "scores": {
+    "complexity": {
+     "value": 0.84,
+     "band": 4,
+     "rank": 11
+    },
+    "research": {
+     "value": 0.17,
+     "band": 3,
+     "rank": 29
+    },
+    "industry": {
+     "value": 0.76,
+     "band": 4,
+     "rank": 12
+    },
+    "invention": {
+     "value": 0.77,
+     "band": 4,
+     "rank": 8
+    },
+    "demand": {
+     "value": 0.0,
+     "band": 0,
+     "rank": 81
+    },
+    "emergence": {
+     "value": 0.635,
+     "band": 4,
+     "rank": 4
+    }
+   },
+   "flags": {
+    "code": "110",
+    "research": true,
+    "capability": true,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Hold and watch",
+    "text": "Research is emerging and the industrial base exists, but the demand signal has not arrived. Capability is worth maintaining; capital deployment is not yet justified by the pull."
+   }
+  },
+  {
+   "id": "space-science-advanced-instrumentation",
+   "name": "Space science & advanced instrumentation",
+   "level": "opportunity",
+   "definition": "Space and astronomical instrumentation, precision optics and sensing payloads. Buyers include space agencies, satellite operators, defence primes and research infrastructure programs.",
+   "size": "L",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Physics, Photonics & Instruments"
+   ],
+   "domains": [
+    "Stellar, planetary, and galactic studies"
+   ],
+   "subdomains": [
+    {
+     "name": "Stellar, planetary, and galactic studies",
+     "publishedRank": 52
+    }
+   ],
+   "themes": [
+    "Quantum technology",
+    "Space & advanced instrumentation"
+   ],
+   "rank": 5,
+   "scores": {
+    "complexity": {
+     "value": 0.9,
+     "band": 4,
+     "rank": 7
+    },
+    "research": {
+     "value": 0.24,
+     "band": 4,
+     "rank": 16
+    },
+    "industry": {
+     "value": 0.61,
+     "band": 3,
+     "rank": 23
+    },
+    "invention": {
+     "value": 0.79,
+     "band": 4,
+     "rank": 7
+    },
+    "demand": {
+     "value": 0.18,
+     "band": 1,
+     "rank": 52
+    },
+    "emergence": {
+     "value": 0.635,
+     "band": 4,
+     "rank": 5
+    }
+   },
+   "flags": {
+    "code": "110",
+    "research": true,
+    "capability": true,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Hold and watch",
+    "text": "Research is emerging and the industrial base exists, but the demand signal has not arrived. Capability is worth maintaining; capital deployment is not yet justified by the pull."
+   }
+  },
+  {
+   "id": "chemical-safety-and-risk-management",
+   "name": "Chemical Safety and Risk Management",
+   "level": "domain",
+   "definition": "Hazardous substance assessment, exposure control and chemical regulation.",
+   "size": "M†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Chemistry & Chemical Engineering"
+   ],
+   "domains": [
+    "Chemical Safety and Risk Management"
+   ],
+   "subdomains": [
+    {
+     "name": "Chemical Safety and Risk Management",
+     "publishedRank": 103
+    }
+   ],
+   "themes": [
+    "Water & environment technology"
+   ],
+   "rank": 6,
+   "scores": {
+    "complexity": {
+     "value": 0.73,
+     "band": 3,
+     "rank": 19
+    },
+    "research": {
+     "value": 0.01,
+     "band": 0,
+     "rank": 73
+    },
+    "industry": {
+     "value": 0.87,
+     "band": 4,
+     "rank": 5
+    },
+    "invention": {
+     "value": 0.79,
+     "band": 4,
+     "rank": 6
+    },
+    "demand": {
+     "value": 0.1,
+     "band": 0,
+     "rank": 68
+    },
+    "emergence": {
+     "value": 0.6,
+     "band": 4,
+     "rank": 6
+    }
+   },
+   "flags": {
+    "code": "010",
+    "research": false,
+    "capability": true,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Defend",
+    "text": "An industrial base exists without emerging research or demand growth. The question is retention, not expansion."
+   }
+  },
+  {
+   "id": "applied-ai-edge-computing-language-tech",
+   "name": "Applied AI, edge computing & language tech",
+   "level": "opportunity",
+   "definition": "Applied machine learning, on-device and edge inference, and language and text analytics. Buyers include industrial operators, government agencies, defence and software vendors embedding the capability in their own products.",
+   "size": "L→XL",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "ICT & Digital Technology"
+   ],
+   "domains": [
+    "IoT and Edge/Fog Computing",
+    "Topic Modeling"
+   ],
+   "subdomains": [
+    {
+     "name": "IoT and Edge/Fog Computing",
+     "publishedRank": 6
+    },
+    {
+     "name": "Topic Modeling",
+     "publishedRank": 22
+    }
+   ],
+   "themes": [
+    "Artificial intelligence & machine learning",
+    "Sovereign compute & cyber"
+   ],
+   "rank": 7,
+   "scores": {
+    "complexity": {
+     "value": 0.71,
+     "band": 3,
+     "rank": 22
+    },
+    "research": {
+     "value": 0.33,
+     "band": 4,
+     "rank": 3
+    },
+    "industry": {
+     "value": 0.35,
+     "band": 2,
+     "rank": 44
+    },
+    "invention": {
+     "value": 1.0,
+     "band": 4,
+     "rank": 1
+    },
+    "demand": {
+     "value": 0.52,
+     "band": 4,
+     "rank": 11
+    },
+    "emergence": {
+     "value": 0.598,
+     "band": 4,
+     "rank": 7
+    }
+   },
+   "flags": {
+    "code": "111",
+    "research": true,
+    "capability": true,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Scale",
+    "text": "Emerging research, existing industrial capability and global demand all register. This is the only combination where the case does not depend on fixing something first."
+   }
+  },
+  {
+   "id": "oil-and-gas-production-techniques",
+   "name": "Oil and Gas Production Techniques",
+   "level": "domain",
+   "definition": "Drilling, completion, enhanced recovery and production engineering.",
+   "size": "L†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Engineering & Infrastructure"
+   ],
+   "domains": [
+    "Oil and Gas Production Techniques"
+   ],
+   "subdomains": [
+    {
+     "name": "Oil and Gas Production Techniques",
+     "publishedRank": 112
+    }
+   ],
+   "themes": [
+    "Mining & resources"
+   ],
+   "rank": 8,
+   "scores": {
+    "complexity": {
+     "value": 0.84,
+     "band": 4,
+     "rank": 13
+    },
+    "research": {
+     "value": 0.03,
+     "band": 1,
+     "rank": 60
+    },
+    "industry": {
+     "value": 0.73,
+     "band": 4,
+     "rank": 15
+    },
+    "invention": {
+     "value": 0.72,
+     "band": 4,
+     "rank": 11
+    },
+    "demand": {
+     "value": 0.06,
+     "band": 0,
+     "rank": 78
+    },
+    "emergence": {
+     "value": 0.58,
+     "band": 4,
+     "rank": 8
+    }
+   },
+   "flags": {
+    "code": "010",
+    "research": false,
+    "capability": true,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Defend",
+    "text": "An industrial base exists without emerging research or demand growth. The question is retention, not expansion."
+   }
+  },
+  {
+   "id": "ethics-and-social-impacts-of-ai",
+   "name": "Ethics and Social Impacts of AI",
+   "level": "domain",
+   "definition": "Fairness, accountability, governance and societal consequences of AI deployment.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Ethics and Social Impacts of AI"
+   ],
+   "subdomains": [
+    {
+     "name": "Ethics and Social Impacts of AI",
+     "publishedRank": 84
+    }
+   ],
+   "themes": [
+    "Artificial intelligence & machine learning"
+   ],
+   "rank": 9,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": 1.0,
+     "band": 4,
+     "rank": 1
+    },
+    "industry": {
+     "value": 0.14,
+     "band": 0,
+     "rank": 78
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": 0.2,
+     "band": 2,
+     "rank": 45
+    },
+    "emergence": {
+     "value": 0.57,
+     "band": 4,
+     "rank": 9
+    }
+   },
+   "flags": {
+    "code": "100",
+    "research": true,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Early stage",
+    "text": "Research is emerging on its own. Neither industry structure nor demand supports investment yet. Monitor rather than fund."
+   }
+  },
+  {
+   "id": "energy-systems-microgrids-grid-edge",
+   "name": "Energy systems, microgrids & grid edge",
+   "level": "opportunity",
+   "definition": "Microgrid design and control, distributed energy resource orchestration and grid-edge hardware and software. Buyers include network operators, remote and island communities, mining operations and commercial energy users.",
+   "size": "L",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Engineering & Infrastructure"
+   ],
+   "domains": [
+    "Microgrid Control and Optimization"
+   ],
+   "subdomains": [
+    {
+     "name": "Microgrid Control and Optimization",
+     "publishedRank": 21
+    }
+   ],
+   "themes": [
+    "Clean energy & grid"
+   ],
+   "rank": 10,
+   "scores": {
+    "complexity": {
+     "value": 0.79,
+     "band": 3,
+     "rank": 16
+    },
+    "research": {
+     "value": 0.21,
+     "band": 3,
+     "rank": 20
+    },
+    "industry": {
+     "value": 0.6,
+     "band": 3,
+     "rank": 24
+    },
+    "invention": {
+     "value": 0.66,
+     "band": 4,
+     "rank": 13
+    },
+    "demand": {
+     "value": 0.35,
+     "band": 3,
+     "rank": 27
+    },
+    "emergence": {
+     "value": 0.565,
+     "band": 4,
+     "rank": 10
+    }
+   },
+   "flags": {
+    "code": "111",
+    "research": true,
+    "capability": true,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Scale",
+    "text": "Emerging research, existing industrial capability and global demand all register. This is the only combination where the case does not depend on fixing something first."
+   }
+  },
+  {
+   "id": "advanced-radiotherapy-techniques",
+   "name": "Advanced Radiotherapy Techniques",
+   "level": "domain",
+   "definition": "Image-guided, stereotactic and particle radiotherapy planning and delivery.",
+   "size": "M†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Health & Medical Technology"
+   ],
+   "domains": [
+    "Advanced Radiotherapy Techniques"
+   ],
+   "subdomains": [
+    {
+     "name": "Inflammatory Bowel Disease",
+     "publishedRank": 33
+    },
+    {
+     "name": "Prostate Cancer Treatment and Research",
+     "publishedRank": 45
+    },
+    {
+     "name": "Advanced Radiotherapy Techniques",
+     "publishedRank": 76
+    },
+    {
+     "name": "Cervical Cancer and HPV Research",
+     "publishedRank": 79
+    }
+   ],
+   "themes": [
+    "Ageing & chronic disease",
+    "Medical devices & diagnostics"
+   ],
+   "rank": 11,
+   "scores": {
+    "complexity": {
+     "value": 0.89,
+     "band": 4,
+     "rank": 8
+    },
+    "research": {
+     "value": 0.14,
+     "band": 2,
+     "rank": 33
+    },
+    "industry": {
+     "value": 0.8,
+     "band": 4,
+     "rank": 6
+    },
+    "invention": {
+     "value": 0.39,
+     "band": 3,
+     "rank": 27
+    },
+    "demand": {
+     "value": 0.18,
+     "band": 1,
+     "rank": 50
+    },
+    "emergence": {
+     "value": 0.555,
+     "band": 4,
+     "rank": 11
+    }
+   },
+   "flags": {
+    "code": "110",
+    "research": true,
+    "capability": true,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Hold and watch",
+    "text": "Research is emerging and the industrial base exists, but the demand signal has not arrived. Capability is worth maintaining; capital deployment is not yet justified by the pull."
+   }
+  },
+  {
+   "id": "preventive-metabolic-health",
+   "name": "Preventive & metabolic health",
+   "level": "opportunity",
+   "definition": "Population-scale prevention: nutrition and activity programs, weight-management services and metabolic risk screening. Buyers include health departments, primary care networks, insurers and employers.",
+   "size": "XL",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Health & Medical Technology"
+   ],
+   "domains": [
+    "Obesity, Physical Activity, Diet"
+   ],
+   "subdomains": [
+    {
+     "name": "Neonatal Respiratory Health Research",
+     "publishedRank": 1
+    },
+    {
+     "name": "Obesity, Physical Activity, Diet",
+     "publishedRank": 2
+    },
+    {
+     "name": "Dementia and Cognitive Impairment Research",
+     "publishedRank": 26
+    },
+    {
+     "name": "Vitamin D Research Studies",
+     "publishedRank": 41
+    }
+   ],
+   "themes": [
+    "Ageing & chronic disease",
+    "Mental health & neuroscience",
+    "Sports science"
+   ],
+   "rank": 12,
+   "scores": {
+    "complexity": {
+     "value": 0.79,
+     "band": 3,
+     "rank": 17
+    },
+    "research": {
+     "value": 0.24,
+     "band": 4,
+     "rank": 14
+    },
+    "industry": {
+     "value": 0.74,
+     "band": 4,
+     "rank": 14
+    },
+    "invention": {
+     "value": 0.44,
+     "band": 3,
+     "rank": 24
+    },
+    "demand": {
+     "value": 0.98,
+     "band": 4,
+     "rank": 2
+    },
+    "emergence": {
+     "value": 0.553,
+     "band": 4,
+     "rank": 12
+    }
+   },
+   "flags": {
+    "code": "111",
+    "research": true,
+    "capability": true,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Scale",
+    "text": "Emerging research, existing industrial capability and global demand all register. This is the only combination where the case does not depend on fixing something first."
+   }
+  },
+  {
+   "id": "sports-science-performance-msk-health",
+   "name": "Sports science, performance & MSK health",
+   "level": "opportunity",
+   "definition": "Athlete performance and load monitoring, injury prevention and musculoskeletal rehabilitation services and devices. End markets include professional sporting organisations, defence, insurers and allied health providers.",
+   "size": "L",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Health & Medical Technology"
+   ],
+   "domains": [
+    "Sports Performance and Training"
+   ],
+   "subdomains": [
+    {
+     "name": "Sports Performance and Training",
+     "publishedRank": 38
+    }
+   ],
+   "themes": [
+    "Sports science"
+   ],
+   "rank": 13,
+   "scores": {
+    "complexity": {
+     "value": 0.87,
+     "band": 4,
+     "rank": 9
+    },
+    "research": {
+     "value": 0.13,
+     "band": 2,
+     "rank": 35
+    },
+    "industry": {
+     "value": 0.79,
+     "band": 4,
+     "rank": 8
+    },
+    "invention": {
+     "value": 0.42,
+     "band": 3,
+     "rank": 25
+    },
+    "demand": {
+     "value": 0.29,
+     "band": 2,
+     "rank": 34
+    },
+    "emergence": {
+     "value": 0.553,
+     "band": 4,
+     "rank": 13
+    }
+   },
+   "flags": {
+    "code": "111",
+    "research": true,
+    "capability": true,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Scale",
+    "text": "Emerging research, existing industrial capability and global demand all register. This is the only combination where the case does not depend on fixing something first."
+   }
+  },
+  {
+   "id": "fluid-dynamics-and-turbulent-flows",
+   "name": "Fluid Dynamics and Turbulent Flows",
+   "level": "domain",
+   "definition": "Turbulence, computational fluid dynamics and flow control in engineering systems.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Engineering & Infrastructure"
+   ],
+   "domains": [
+    "Fluid Dynamics and Turbulent Flows"
+   ],
+   "subdomains": [
+    {
+     "name": "Fluid Dynamics and Turbulent Flows",
+     "publishedRank": 104
+    }
+   ],
+   "themes": [
+    "Infrastructure & construction"
+   ],
+   "rank": 14,
+   "scores": {
+    "complexity": {
+     "value": 0.72,
+     "band": 3,
+     "rank": 20
+    },
+    "research": {
+     "value": 0.24,
+     "band": 4,
+     "rank": 13
+    },
+    "industry": {
+     "value": 0.56,
+     "band": 3,
+     "rank": 28
+    },
+    "invention": {
+     "value": 0.66,
+     "band": 4,
+     "rank": 14
+    },
+    "demand": {
+     "value": 0.07,
+     "band": 0,
+     "rank": 76
+    },
+    "emergence": {
+     "value": 0.545,
+     "band": 4,
+     "rank": 14
+    }
+   },
+   "flags": {
+    "code": "110",
+    "research": true,
+    "capability": true,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Hold and watch",
+    "text": "Research is emerging and the industrial base exists, but the demand signal has not arrived. Capability is worth maintaining; capital deployment is not yet justified by the pull."
+   }
+  },
+  {
+   "id": "stroke-neurovascular-intervention-technology",
+   "name": "Stroke & neurovascular-intervention technology",
+   "level": "opportunity",
+   "definition": "Acute stroke imaging, thrombectomy devices and the service models around time-critical intervention. End markets include hospital neurointervention units, device manufacturers and health systems building stroke networks.",
+   "size": "S†",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Health & Medical Technology"
+   ],
+   "domains": [
+    "Acute Ischemic Stroke Management"
+   ],
+   "subdomains": [
+    {
+     "name": "Acute Ischemic Stroke Management",
+     "publishedRank": 10
+    }
+   ],
+   "themes": [
+    "Medical devices & diagnostics"
+   ],
+   "rank": 15,
+   "scores": {
+    "complexity": {
+     "value": 0.87,
+     "band": 4,
+     "rank": 10
+    },
+    "research": {
+     "value": 0.11,
+     "band": 2,
+     "rank": 38
+    },
+    "industry": {
+     "value": 0.8,
+     "band": 4,
+     "rank": 7
+    },
+    "invention": {
+     "value": 0.4,
+     "band": 3,
+     "rank": 26
+    },
+    "demand": {
+     "value": 0.51,
+     "band": 4,
+     "rank": 12
+    },
+    "emergence": {
+     "value": 0.545,
+     "band": 4,
+     "rank": 15
+    }
+   },
+   "flags": {
+    "code": "111",
+    "research": true,
+    "capability": true,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Scale",
+    "text": "Emerging research, existing industrial capability and global demand all register. This is the only combination where the case does not depend on fixing something first."
+   }
+  },
+  {
+   "id": "immune-cell-function-and-interaction",
+   "name": "Immune Cell Function and Interaction",
+   "level": "domain",
+   "definition": "Immune cell signalling, differentiation and the cellular basis of immune response.",
+   "size": "M†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Biotechnology & Life Sciences"
+   ],
+   "domains": [
+    "Immune Cell Function and Interaction"
+   ],
+   "subdomains": [
+    {
+     "name": "CAR-T cell therapy research",
+     "publishedRank": 68
+    },
+    {
+     "name": "Immune Cell Function and Interaction",
+     "publishedRank": 85
+    },
+    {
+     "name": "Cancer Immunotherapy and Biomarkers",
+     "publishedRank": 88
+    }
+   ],
+   "themes": [
+    "Biotechnology & therapeutics"
+   ],
+   "rank": 16,
+   "scores": {
+    "complexity": {
+     "value": 0.96,
+     "band": 4,
+     "rank": 4
+    },
+    "research": {
+     "value": 0.17,
+     "band": 3,
+     "rank": 31
+    },
+    "industry": {
+     "value": 0.75,
+     "band": 4,
+     "rank": 13
+    },
+    "invention": {
+     "value": 0.28,
+     "band": 2,
+     "rank": 40
+    },
+    "demand": {
+     "value": 0.19,
+     "band": 1,
+     "rank": 48
+    },
+    "emergence": {
+     "value": 0.54,
+     "band": 3,
+     "rank": 16
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "ophthalmic-precision-medical-devices",
+   "name": "Ophthalmic & precision medical devices",
+   "level": "opportunity",
+   "definition": "Ophthalmic diagnostics and treatment devices and adjacent precision medical instruments. Buyers include ophthalmology and optometry practices, hospital procurement and global device distributors.",
+   "size": "L",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Health & Medical Technology"
+   ],
+   "domains": [
+    "Retinal Diseases and Treatments"
+   ],
+   "subdomains": [
+    {
+     "name": "Dental Health and Care Utilization",
+     "publishedRank": 4
+    },
+    {
+     "name": "Traumatic Brain Injury and Neurovascular Disturbances",
+     "publishedRank": 29
+    },
+    {
+     "name": "Cutaneous Melanoma Detection and Management",
+     "publishedRank": 70
+    },
+    {
+     "name": "Retinal Diseases and Treatments",
+     "publishedRank": 72
+    }
+   ],
+   "themes": [
+    "Medical devices & diagnostics",
+    "Mental health & neuroscience"
+   ],
+   "rank": 17,
+   "scores": {
+    "complexity": {
+     "value": 0.84,
+     "band": 4,
+     "rank": 14
+    },
+    "research": {
+     "value": 0.1,
+     "band": 2,
+     "rank": 41
+    },
+    "industry": {
+     "value": 0.77,
+     "band": 4,
+     "rank": 11
+    },
+    "invention": {
+     "value": 0.45,
+     "band": 3,
+     "rank": 22
+    },
+    "demand": {
+     "value": 0.38,
+     "band": 3,
+     "rank": 23
+    },
+    "emergence": {
+     "value": 0.54,
+     "band": 3,
+     "rank": 17
+    }
+   },
+   "flags": {
+    "code": "010",
+    "research": false,
+    "capability": true,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Defend",
+    "text": "An industrial base exists without emerging research or demand growth. The question is retention, not expansion."
+   }
+  },
+  {
+   "id": "vector-borne-disease-control-diagnostics",
+   "name": "Vector-borne disease control & diagnostics",
+   "level": "opportunity",
+   "definition": "Vector surveillance and biocontrol, arbovirus diagnostics and outbreak response services. Buyers include public health agencies in Australia and the Indo-Pacific, multilateral health programs and agricultural biosecurity bodies.",
+   "size": "S†",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Health & Medical Technology"
+   ],
+   "domains": [
+    "Mosquito-borne diseases and control"
+   ],
+   "subdomains": [
+    {
+     "name": "Gut microbiota and health",
+     "publishedRank": 8
+    },
+    {
+     "name": "Cystic Fibrosis Research Advances",
+     "publishedRank": 40
+    },
+    {
+     "name": "Mosquito-borne diseases and control",
+     "publishedRank": 42
+    },
+    {
+     "name": "Tuberculosis Research and Epidemiology",
+     "publishedRank": 51
+    },
+    {
+     "name": "HIV/AIDS Research and Interventions",
+     "publishedRank": 58
+    }
+   ],
+   "themes": [
+    "Biosecurity & vector control",
+    "Biotechnology & therapeutics"
+   ],
+   "rank": 18,
+   "scores": {
+    "complexity": {
+     "value": 0.84,
+     "band": 4,
+     "rank": 15
+    },
+    "research": {
+     "value": 0.18,
+     "band": 3,
+     "rank": 28
+    },
+    "industry": {
+     "value": 0.79,
+     "band": 4,
+     "rank": 9
+    },
+    "invention": {
+     "value": 0.35,
+     "band": 2,
+     "rank": 34
+    },
+    "demand": {
+     "value": 0.49,
+     "band": 4,
+     "rank": 13
+    },
+    "emergence": {
+     "value": 0.54,
+     "band": 3,
+     "rank": 18
+    }
+   },
+   "flags": {
+    "code": "101",
+    "research": true,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Build the base",
+    "text": "Research is emerging and demand exists, but the industrial and IP base does not. Value will be captured offshore unless the capability gap closes first."
+   }
+  },
+  {
+   "id": "advanced-mimo-systems-optimization",
+   "name": "Advanced MIMO Systems Optimization",
+   "level": "domain",
+   "definition": "Multi-antenna wireless systems, beamforming and spectral efficiency for modern networks.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Engineering & Infrastructure"
+   ],
+   "domains": [
+    "Advanced MIMO Systems Optimization"
+   ],
+   "subdomains": [
+    {
+     "name": "Advanced MIMO Systems Optimization",
+     "publishedRank": 64
+    }
+   ],
+   "themes": [
+    "Defence-adjacent capability",
+    "Semiconductors & microelectronics"
+   ],
+   "rank": 19,
+   "scores": {
+    "complexity": {
+     "value": 0.76,
+     "band": 3,
+     "rank": 18
+    },
+    "research": {
+     "value": 0.1,
+     "band": 2,
+     "rank": 39
+    },
+    "industry": {
+     "value": 0.54,
+     "band": 3,
+     "rank": 29
+    },
+    "invention": {
+     "value": 0.73,
+     "band": 4,
+     "rank": 10
+    },
+    "demand": {
+     "value": 0.19,
+     "band": 1,
+     "rank": 46
+    },
+    "emergence": {
+     "value": 0.533,
+     "band": 3,
+     "rank": 19
+    }
+   },
+   "flags": {
+    "code": "110",
+    "research": true,
+    "capability": true,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Hold and watch",
+    "text": "Research is emerging and the industrial base exists, but the demand signal has not arrived. Capability is worth maintaining; capital deployment is not yet justified by the pull."
+   }
+  },
+  {
+   "id": "hydrocarbon-exploration-and-reservoir-analysis",
+   "name": "Hydrocarbon exploration and reservoir analysis",
+   "level": "domain",
+   "definition": "Petroleum systems, seismic interpretation and reservoir characterisation.",
+   "size": "M†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Engineering & Infrastructure"
+   ],
+   "domains": [
+    "Hydrocarbon exploration and reservoir analysis"
+   ],
+   "subdomains": [
+    {
+     "name": "Structural Behavior of Reinforced Concrete",
+     "publishedRank": 53
+    },
+    {
+     "name": "Hydrocarbon exploration and reservoir analysis",
+     "publishedRank": 87
+    },
+    {
+     "name": "Structural Health Monitoring Techniques",
+     "publishedRank": 99
+    }
+   ],
+   "themes": [
+    "Infrastructure & construction",
+    "Medical devices & diagnostics",
+    "Mining & resources"
+   ],
+   "rank": 20,
+   "scores": {
+    "complexity": {
+     "value": 0.7,
+     "band": 3,
+     "rank": 23
+    },
+    "research": {
+     "value": 0.21,
+     "band": 3,
+     "rank": 21
+    },
+    "industry": {
+     "value": 0.58,
+     "band": 3,
+     "rank": 27
+    },
+    "invention": {
+     "value": 0.63,
+     "band": 3,
+     "rank": 16
+    },
+    "demand": {
+     "value": 0.15,
+     "band": 1,
+     "rank": 59
+    },
+    "emergence": {
+     "value": 0.53,
+     "band": 3,
+     "rank": 20
+    }
+   },
+   "flags": {
+    "code": "110",
+    "research": true,
+    "capability": true,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Hold and watch",
+    "text": "Research is emerging and the industrial base exists, but the demand signal has not arrived. Capability is worth maintaining; capital deployment is not yet justified by the pull."
+   }
+  },
+  {
+   "id": "mitochondrial-function-and-pathology",
+   "name": "Mitochondrial Function and Pathology",
+   "level": "domain",
+   "definition": "Mitochondrial bioenergetics and its role in metabolic and neurodegenerative disease.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Biotechnology & Life Sciences"
+   ],
+   "domains": [
+    "Mitochondrial Function and Pathology"
+   ],
+   "subdomains": [
+    {
+     "name": "Mitochondrial Function and Pathology",
+     "publishedRank": 56
+    }
+   ],
+   "themes": [
+    "Biotechnology & therapeutics"
+   ],
+   "rank": 21,
+   "scores": {
+    "complexity": {
+     "value": 0.98,
+     "band": 4,
+     "rank": 2
+    },
+    "research": {
+     "value": 0.15,
+     "band": 3,
+     "rank": 32
+    },
+    "industry": {
+     "value": 0.68,
+     "band": 3,
+     "rank": 20
+    },
+    "invention": {
+     "value": 0.27,
+     "band": 1,
+     "rank": 43
+    },
+    "demand": {
+     "value": 0.25,
+     "band": 2,
+     "rank": 40
+    },
+    "emergence": {
+     "value": 0.52,
+     "band": 3,
+     "rank": 21
+    }
+   },
+   "flags": {
+    "code": "100",
+    "research": true,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Early stage",
+    "text": "Research is emerging on its own. Neither industry structure nor demand supports investment yet. Monitor rather than fund."
+   }
+  },
+  {
+   "id": "health-economics-hta-digital-health",
+   "name": "Health economics, HTA & digital health",
+   "level": "opportunity",
+   "definition": "Health technology assessment, cost-effectiveness modelling, outcomes measurement and the digital systems that collect it. End markets include reimbursement agencies, hospital networks, pharmaceutical and device firms, and overseas health ministries.",
+   "size": "XL",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Health & Medical Technology"
+   ],
+   "domains": [
+    "Health Systems, Economic Evaluations, Quality of Life"
+   ],
+   "subdomains": [
+    {
+     "name": "Health Systems, Economic Evaluations, Quality of Life",
+     "publishedRank": 3
+    }
+   ],
+   "themes": [
+    "Digital health"
+   ],
+   "rank": 22,
+   "scores": {
+    "complexity": {
+     "value": 0.68,
+     "band": 3,
+     "rank": 24
+    },
+    "research": {
+     "value": 0.22,
+     "band": 3,
+     "rank": 18
+    },
+    "industry": {
+     "value": 0.69,
+     "band": 3,
+     "rank": 18
+    },
+    "invention": {
+     "value": 0.45,
+     "band": 3,
+     "rank": 21
+    },
+    "demand": {
+     "value": 0.76,
+     "band": 4,
+     "rank": 4
+    },
+    "emergence": {
+     "value": 0.51,
+     "band": 3,
+     "rank": 22
+    }
+   },
+   "flags": {
+    "code": "111",
+    "research": true,
+    "capability": true,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Scale",
+    "text": "Emerging research, existing industrial capability and global demand all register. This is the only combination where the case does not depend on fixing something first."
+   }
+  },
+  {
+   "id": "vaccines-infectious-disease-rna-biologics",
+   "name": "Vaccines, infectious disease & RNA biologics",
+   "level": "opportunity",
+   "definition": "RNA and protein therapeutics, vaccine development and the fill-finish and biologics manufacturing behind them. Buyers include national immunisation programs, global vaccine purchasers and pharmaceutical partners.",
+   "size": "XL",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Biotechnology & Life Sciences"
+   ],
+   "domains": [
+    "RNA and protein synthesis mechanisms"
+   ],
+   "subdomains": [
+    {
+     "name": "RNA and protein synthesis mechanisms",
+     "publishedRank": 46
+    }
+   ],
+   "themes": [
+    "Biotechnology & therapeutics"
+   ],
+   "rank": 23,
+   "scores": {
+    "complexity": {
+     "value": 0.97,
+     "band": 4,
+     "rank": 3
+    },
+    "research": {
+     "value": 0.07,
+     "band": 2,
+     "rank": 47
+    },
+    "industry": {
+     "value": 0.68,
+     "band": 3,
+     "rank": 21
+    },
+    "invention": {
+     "value": 0.32,
+     "band": 2,
+     "rank": 37
+    },
+    "demand": {
+     "value": 0.32,
+     "band": 3,
+     "rank": 30
+    },
+    "emergence": {
+     "value": 0.51,
+     "band": 3,
+     "rank": 23
+    }
+   },
+   "flags": {
+    "code": "001",
+    "research": false,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Partner or import",
+    "text": "Demand exists with no domestic research or industrial base behind it. Meeting it locally means building from nothing."
+   }
+  },
+  {
+   "id": "reproductive-biology-and-fertility",
+   "name": "Reproductive Biology and Fertility",
+   "level": "domain",
+   "definition": "Gamete biology, assisted reproduction and the determinants of fertility.",
+   "size": "M†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Biotechnology & Life Sciences"
+   ],
+   "domains": [
+    "Reproductive Biology and Fertility"
+   ],
+   "subdomains": [
+    {
+     "name": "Reproductive Biology and Fertility",
+     "publishedRank": 39
+    }
+   ],
+   "themes": [
+    "Biotechnology & therapeutics"
+   ],
+   "rank": 24,
+   "scores": {
+    "complexity": {
+     "value": 0.94,
+     "band": 4,
+     "rank": 6
+    },
+    "research": {
+     "value": 0.05,
+     "band": 1,
+     "rank": 52
+    },
+    "industry": {
+     "value": 0.72,
+     "band": 3,
+     "rank": 17
+    },
+    "invention": {
+     "value": 0.31,
+     "band": 2,
+     "rank": 38
+    },
+    "demand": {
+     "value": 0.36,
+     "band": 3,
+     "rank": 25
+    },
+    "emergence": {
+     "value": 0.505,
+     "band": 3,
+     "rank": 24
+    }
+   },
+   "flags": {
+    "code": "001",
+    "research": false,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Partner or import",
+    "text": "Demand exists with no domestic research or industrial base behind it. Meeting it locally means building from nothing."
+   }
+  },
+  {
+   "id": "premium-agrifood-food-science-nutraceuticals",
+   "name": "Premium agrifood, food science & nutraceuticals",
+   "level": "opportunity",
+   "definition": "Premium protein and produce, food processing and formulation, and nutraceutical manufacture. End markets include export food buyers in Asia, retail brand owners and supplement manufacturers.",
+   "size": "L",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Agriculture & Food"
+   ],
+   "domains": [
+    "Meat and Animal Product Quality"
+   ],
+   "subdomains": [
+    {
+     "name": "Meat and Animal Product Quality",
+     "publishedRank": 7
+    },
+    {
+     "name": "Food Science and Nutritional Studies",
+     "publishedRank": 23
+    },
+    {
+     "name": "Essential Oils and Antimicrobial Activity",
+     "publishedRank": 57
+    },
+    {
+     "name": "Medicinal Plant Research",
+     "publishedRank": 141
+    }
+   ],
+   "themes": [
+    "Agrifood & protein",
+    "Biotechnology & therapeutics"
+   ],
+   "rank": 25,
+   "scores": {
+    "complexity": {
+     "value": 0.46,
+     "band": 2,
+     "rank": 41
+    },
+    "research": {
+     "value": 0.19,
+     "band": 3,
+     "rank": 26
+    },
+    "industry": {
+     "value": 0.88,
+     "band": 4,
+     "rank": 4
+    },
+    "invention": {
+     "value": 0.44,
+     "band": 3,
+     "rank": 23
+    },
+    "demand": {
+     "value": 0.55,
+     "band": 4,
+     "rank": 10
+    },
+    "emergence": {
+     "value": 0.493,
+     "band": 3,
+     "rank": 25
+    }
+   },
+   "flags": {
+    "code": "111",
+    "research": true,
+    "capability": true,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Scale",
+    "text": "Emerging research, existing industrial capability and global demand all register. This is the only combination where the case does not depend on fixing something first."
+   }
+  },
+  {
+   "id": "transportation-planning-and-optimization",
+   "name": "Transportation Planning and Optimization",
+   "level": "domain",
+   "definition": "Network planning, traffic assignment and freight and passenger movement optimisation.",
+   "size": "M†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Engineering & Infrastructure"
+   ],
+   "domains": [
+    "Transportation Planning and Optimization"
+   ],
+   "subdomains": [
+    {
+     "name": "Stability and Control of Uncertain Systems",
+     "publishedRank": 66
+    },
+    {
+     "name": "Human-Automation Interaction and Safety",
+     "publishedRank": 78
+    },
+    {
+     "name": "Modeling, Simulation, and Optimization",
+     "publishedRank": 83
+    },
+    {
+     "name": "Transportation Planning and Optimization",
+     "publishedRank": 107
+    }
+   ],
+   "themes": [
+    "Artificial intelligence & machine learning",
+    "Clean energy & grid",
+    "Defence-adjacent capability",
+    "Infrastructure & construction"
+   ],
+   "rank": 26,
+   "scores": {
+    "complexity": {
+     "value": 0.72,
+     "band": 3,
+     "rank": 21
+    },
+    "research": {
+     "value": 0.18,
+     "band": 3,
+     "rank": 27
+    },
+    "industry": {
+     "value": 0.51,
+     "band": 3,
+     "rank": 31
+    },
+    "invention": {
+     "value": 0.56,
+     "band": 3,
+     "rank": 18
+    },
+    "demand": {
+     "value": 0.19,
+     "band": 1,
+     "rank": 49
+    },
+    "emergence": {
+     "value": 0.493,
+     "band": 3,
+     "rank": 26
+    }
+   },
+   "flags": {
+    "code": "110",
+    "research": true,
+    "capability": true,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Hold and watch",
+    "text": "Research is emerging and the industrial base exists, but the demand signal has not arrived. Capability is worth maintaining; capital deployment is not yet justified by the pull."
+   }
+  },
+  {
+   "id": "responsible-ai-information-integrity",
+   "name": "Responsible AI & information integrity",
+   "level": "opportunity",
+   "definition": "AI assurance, content provenance, misinformation analysis and the governance services around them. End markets include platforms, regulators, electoral and public broadcasters, and enterprises facing AI compliance obligations.",
+   "size": "L",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Social and Media Discourse, Contested Identities, and Turkish and Post-Ottoman Studies"
+   ],
+   "subdomains": [
+    {
+     "name": "Social and Media Discourse, Contested Identities, and Turkish and Post-Ottoman Studies",
+     "publishedRank": 50
+    }
+   ],
+   "themes": [],
+   "rank": 27,
+   "scores": {
+    "complexity": {
+     "value": 0.59,
+     "band": 3,
+     "rank": 29
+    },
+    "research": {
+     "value": 0.27,
+     "band": 4,
+     "rank": 10
+    },
+    "industry": {
+     "value": 0.27,
+     "band": 1,
+     "rank": 58
+    },
+    "invention": {
+     "value": 0.74,
+     "band": 4,
+     "rank": 9
+    },
+    "demand": {
+     "value": 0.27,
+     "band": 2,
+     "rank": 36
+    },
+    "emergence": {
+     "value": 0.468,
+     "band": 3,
+     "rank": 27
+    }
+   },
+   "flags": {
+    "code": "111",
+    "research": true,
+    "capability": true,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Scale",
+    "text": "Emerging research, existing industrial capability and global demand all register. This is the only combination where the case does not depend on fixing something first."
+   }
+  },
+  {
+   "id": "environmental-climate-marine-science",
+   "name": "Environmental, climate & marine science",
+   "level": "opportunity",
+   "definition": "Environmental and marine monitoring, blue-carbon and offset verification, and consultancy for sustainable fisheries and coastal management. Buyers include coastal governments, conservation finance vehicles, resource operators and development agencies.",
+   "size": "L",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Energy & Environment"
+   ],
+   "domains": [
+    "Coral and Marine Ecosystems Studies",
+    "Geology and Paleoclimatology Research"
+   ],
+   "subdomains": [
+    {
+     "name": "Coral and Marine Ecosystems Studies",
+     "publishedRank": 9
+    },
+    {
+     "name": "Geology and Paleoclimatology Research",
+     "publishedRank": 18
+    },
+    {
+     "name": "Plant Water Relations and Carbon Dynamics",
+     "publishedRank": 19
+    },
+    {
+     "name": "Microbial Community Ecology and Physiology",
+     "publishedRank": 28
+    },
+    {
+     "name": "Insect and Arachnid Ecology and Behavior",
+     "publishedRank": 65
+    },
+    {
+     "name": "Ecology and Vegetation Dynamics Studies",
+     "publishedRank": 109
+    },
+    {
+     "name": "Plant Ecology and Soil Science",
+     "publishedRank": 117
+    }
+   ],
+   "themes": [
+    "Agrifood & protein",
+    "Biosecurity & vector control",
+    "Climate adaptation & resilience",
+    "Marine & ocean economy",
+    "Water & environment technology"
+   ],
+   "rank": 28,
+   "scores": {
+    "complexity": {
+     "value": 0.35,
+     "band": 0,
+     "rank": 56
+    },
+    "research": {
+     "value": 0.28,
+     "band": 4,
+     "rank": 8
+    },
+    "industry": {
+     "value": 0.58,
+     "band": 3,
+     "rank": 26
+    },
+    "invention": {
+     "value": 0.65,
+     "band": 3,
+     "rank": 15
+    },
+    "demand": {
+     "value": 0.62,
+     "band": 4,
+     "rank": 9
+    },
+    "emergence": {
+     "value": 0.465,
+     "band": 3,
+     "rank": 28
+    }
+   },
+   "flags": {
+    "code": "111",
+    "research": true,
+    "capability": true,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Scale",
+    "text": "Emerging research, existing industrial capability and global demand all register. This is the only combination where the case does not depend on fixing something first."
+   }
+  },
+  {
+   "id": "service-oriented-architecture-and-web-services",
+   "name": "Service-Oriented Architecture and Web Services",
+   "level": "domain",
+   "definition": "Distributed software architecture, service composition and interoperability standards.",
+   "size": "L†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "ICT & Digital Technology"
+   ],
+   "domains": [
+    "Service-Oriented Architecture and Web Services"
+   ],
+   "subdomains": [
+    {
+     "name": "Service-Oriented Architecture and Web Services",
+     "publishedRank": 31
+    }
+   ],
+   "themes": [
+    "Sovereign compute & cyber"
+   ],
+   "rank": 29,
+   "scores": {
+    "complexity": {
+     "value": 0.66,
+     "band": 3,
+     "rank": 26
+    },
+    "research": {
+     "value": 0.0,
+     "band": 0,
+     "rank": 81
+    },
+    "industry": {
+     "value": 0.32,
+     "band": 1,
+     "rank": 50
+    },
+    "invention": {
+     "value": 0.85,
+     "band": 4,
+     "rank": 3
+    },
+    "demand": {
+     "value": 0.42,
+     "band": 3,
+     "rank": 19
+    },
+    "emergence": {
+     "value": 0.458,
+     "band": 3,
+     "rank": 29
+    }
+   },
+   "flags": {
+    "code": "011",
+    "research": false,
+    "capability": true,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Commercialise now",
+    "text": "Industrial capability and demand are both present, but research is not emerging. The window depends on existing assets, not on new discovery."
+   }
+  },
+  {
+   "id": "plant-pathogens-and-fungal-diseases",
+   "name": "Plant Pathogens and Fungal Diseases",
+   "level": "domain",
+   "definition": "Crop disease biology, resistance breeding and fungicide strategy.",
+   "size": "M†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Agriculture & Food"
+   ],
+   "domains": [
+    "Plant Pathogens and Fungal Diseases"
+   ],
+   "subdomains": [
+    {
+     "name": "Plant Pathogens and Fungal Diseases",
+     "publishedRank": 74
+    }
+   ],
+   "themes": [
+    "Agrifood & protein",
+    "Biosecurity & vector control"
+   ],
+   "rank": 30,
+   "scores": {
+    "complexity": {
+     "value": 0.21,
+     "band": 0,
+     "rank": 70
+    },
+    "research": {
+     "value": 0.28,
+     "band": 4,
+     "rank": 9
+    },
+    "industry": {
+     "value": 1.0,
+     "band": 4,
+     "rank": 1
+    },
+    "invention": {
+     "value": 0.33,
+     "band": 2,
+     "rank": 35
+    },
+    "demand": {
+     "value": 0.21,
+     "band": 2,
+     "rank": 43
+    },
+    "emergence": {
+     "value": 0.455,
+     "band": 3,
+     "rank": 30
+    }
+   },
+   "flags": {
+    "code": "100",
+    "research": true,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Early stage",
+    "text": "Research is emerging on its own. Neither industry structure nor demand supports investment yet. Monitor rather than fund."
+   }
+  },
+  {
+   "id": "genetic-and-phenotypic-traits-in-livestock",
+   "name": "Genetic and phenotypic traits in livestock",
+   "level": "domain",
+   "definition": "Animal genetics, genomic selection and heritable production traits.",
+   "size": "M†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Agriculture & Food"
+   ],
+   "domains": [
+    "Genetic and phenotypic traits in livestock"
+   ],
+   "subdomains": [
+    {
+     "name": "Genetic and phenotypic traits in livestock",
+     "publishedRank": 100
+    }
+   ],
+   "themes": [
+    "Agrifood & protein"
+   ],
+   "rank": 31,
+   "scores": {
+    "complexity": {
+     "value": 0.24,
+     "band": 0,
+     "rank": 68
+    },
+    "research": {
+     "value": 0.11,
+     "band": 2,
+     "rank": 37
+    },
+    "industry": {
+     "value": 0.97,
+     "band": 4,
+     "rank": 2
+    },
+    "invention": {
+     "value": 0.36,
+     "band": 2,
+     "rank": 32
+    },
+    "demand": {
+     "value": 0.14,
+     "band": 1,
+     "rank": 60
+    },
+    "emergence": {
+     "value": 0.42,
+     "band": 3,
+     "rank": 31
+    }
+   },
+   "flags": {
+    "code": "100",
+    "research": true,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Early stage",
+    "text": "Research is emerging on its own. Neither industry structure nor demand supports investment yet. Monitor rather than fund."
+   }
+  },
+  {
+   "id": "science-research-and-medicine",
+   "name": "Science, Research, and Medicine",
+   "level": "domain",
+   "definition": "Cross-cutting biomedical research practice, evidence synthesis and translation.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Health & Medical Technology"
+   ],
+   "domains": [
+    "Science, Research, and Medicine"
+   ],
+   "subdomains": [
+    {
+     "name": "Science, Research, and Medicine",
+     "publishedRank": 36
+    }
+   ],
+   "themes": [
+    "Digital health"
+   ],
+   "rank": 32,
+   "scores": {
+    "complexity": {
+     "value": 0.64,
+     "band": 3,
+     "rank": 27
+    },
+    "research": {
+     "value": 0.03,
+     "band": 1,
+     "rank": 61
+    },
+    "industry": {
+     "value": 0.59,
+     "band": 3,
+     "rank": 25
+    },
+    "invention": {
+     "value": 0.36,
+     "band": 2,
+     "rank": 33
+    },
+    "demand": {
+     "value": 0.45,
+     "band": 4,
+     "rank": 15
+    },
+    "emergence": {
+     "value": 0.405,
+     "band": 3,
+     "rank": 32
+    }
+   },
+   "flags": {
+    "code": "001",
+    "research": false,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Partner or import",
+    "text": "Demand exists with no domestic research or industrial base behind it. Meeting it locally means building from nothing."
+   }
+  },
+  {
+   "id": "climate-adaptation-disaster-resilience-liveability",
+   "name": "Climate-adaptation, disaster-resilience & liveability",
+   "level": "opportunity",
+   "definition": "Hazard modelling, resilience planning, emergency response systems and urban heat and green-space work. End markets include state and local government, insurers, utilities and infrastructure owners.",
+   "size": "M",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Disaster Management and Resilience",
+    "Urban Green Space and Health"
+   ],
+   "subdomains": [
+    {
+     "name": "Disaster Management and Resilience",
+     "publishedRank": 14
+    },
+    {
+     "name": "Urban Green Space and Health",
+     "publishedRank": 32
+    }
+   ],
+   "themes": [
+    "Climate adaptation & resilience"
+   ],
+   "rank": 33,
+   "scores": {
+    "complexity": {
+     "value": 0.47,
+     "band": 2,
+     "rank": 37
+    },
+    "research": {
+     "value": 0.47,
+     "band": 4,
+     "rank": 2
+    },
+    "industry": {
+     "value": 0.35,
+     "band": 2,
+     "rank": 45
+    },
+    "invention": {
+     "value": 0.27,
+     "band": 1,
+     "rank": 41
+    },
+    "demand": {
+     "value": 0.7,
+     "band": 4,
+     "rank": 5
+    },
+    "emergence": {
+     "value": 0.39,
+     "band": 2,
+     "rank": 33
+    }
+   },
+   "flags": {
+    "code": "101",
+    "research": true,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Build the base",
+    "text": "Research is emerging and demand exists, but the industrial and IP base does not. Value will be captured offshore unless the capability gap closes first."
+   }
+  },
+  {
+   "id": "plant-and-soil-sciences",
+   "name": "Plant and soil sciences",
+   "level": "domain",
+   "definition": "Soil chemistry, plant nutrition and the interactions governing crop productivity.",
+   "size": "M†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Agriculture & Food"
+   ],
+   "domains": [
+    "Plant and soil sciences"
+   ],
+   "subdomains": [
+    {
+     "name": "Plant and soil sciences",
+     "publishedRank": 81
+    }
+   ],
+   "themes": [
+    "Agrifood & protein"
+   ],
+   "rank": 34,
+   "scores": {
+    "complexity": {
+     "value": 0.26,
+     "band": 0,
+     "rank": 67
+    },
+    "research": {
+     "value": 0.02,
+     "band": 0,
+     "rank": 68
+    },
+    "industry": {
+     "value": 0.69,
+     "band": 3,
+     "rank": 19
+    },
+    "invention": {
+     "value": 0.54,
+     "band": 3,
+     "rank": 19
+    },
+    "demand": {
+     "value": 0.28,
+     "band": 2,
+     "rank": 35
+    },
+    "emergence": {
+     "value": 0.378,
+     "band": 2,
+     "rank": 34
+    }
+   },
+   "flags": {
+    "code": "011",
+    "research": false,
+    "capability": true,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Commercialise now",
+    "text": "Industrial capability and demand are both present, but research is not emerging. The window depends on existing assets, not on new discovery."
+   }
+  },
+  {
+   "id": "e-commerce-and-technology-innovations",
+   "name": "E-commerce and Technology Innovations",
+   "level": "domain",
+   "definition": "Digital commerce platforms, consumer behaviour online and marketplace design.",
+   "size": "M†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "ICT & Digital Technology"
+   ],
+   "domains": [
+    "E-commerce and Technology Innovations"
+   ],
+   "subdomains": [
+    {
+     "name": "E-commerce and Technology Innovations",
+     "publishedRank": 91
+    }
+   ],
+   "themes": [
+    "Sovereign compute & cyber"
+   ],
+   "rank": 35,
+   "scores": {
+    "complexity": {
+     "value": 0.57,
+     "band": 2,
+     "rank": 30
+    },
+    "research": {
+     "value": 0.08,
+     "band": 2,
+     "rank": 42
+    },
+    "industry": {
+     "value": 0.34,
+     "band": 2,
+     "rank": 47
+    },
+    "invention": {
+     "value": 0.5,
+     "band": 3,
+     "rank": 20
+    },
+    "demand": {
+     "value": 0.17,
+     "band": 1,
+     "rank": 53
+    },
+    "emergence": {
+     "value": 0.373,
+     "band": 2,
+     "rank": 35
+    }
+   },
+   "flags": {
+    "code": "010",
+    "research": false,
+    "capability": true,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Defend",
+    "text": "An industrial base exists without emerging research or demand growth. The question is retention, not expansion."
+   }
+  },
+  {
+   "id": "maritime-ports-and-logistics",
+   "name": "Maritime Ports and Logistics",
+   "level": "domain",
+   "definition": "Port operations, shipping networks, terminal productivity and freight supply chains.",
+   "size": "L†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Engineering & Infrastructure"
+   ],
+   "domains": [
+    "Maritime Ports and Logistics"
+   ],
+   "subdomains": [
+    {
+     "name": "Maritime Ports and Logistics",
+     "publishedRank": 90
+    }
+   ],
+   "themes": [
+    "Infrastructure & construction",
+    "Marine & ocean economy"
+   ],
+   "rank": 36,
+   "scores": {
+    "complexity": {
+     "value": 0.57,
+     "band": 2,
+     "rank": 31
+    },
+    "research": {
+     "value": 0.07,
+     "band": 2,
+     "rank": 46
+    },
+    "industry": {
+     "value": 0.46,
+     "band": 2,
+     "rank": 33
+    },
+    "invention": {
+     "value": 0.37,
+     "band": 2,
+     "rank": 30
+    },
+    "demand": {
+     "value": 0.17,
+     "band": 1,
+     "rank": 54
+    },
+    "emergence": {
+     "value": 0.368,
+     "band": 2,
+     "rank": 36
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "aging-elder-care-and-social-issues",
+   "name": "Aging, Elder Care, and Social Issues",
+   "level": "domain",
+   "definition": "Population ageing, aged care service models and the social policy that surrounds them.",
+   "size": "L†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Health & Medical Technology"
+   ],
+   "domains": [
+    "Aging, Elder Care, and Social Issues"
+   ],
+   "subdomains": [
+    {
+     "name": "Aging, Elder Care, and Social Issues",
+     "publishedRank": 69
+    }
+   ],
+   "themes": [
+    "Ageing & chronic disease",
+    "Digital health"
+   ],
+   "rank": 37,
+   "scores": {
+    "complexity": {
+     "value": 0.31,
+     "band": 0,
+     "rank": 61
+    },
+    "research": {
+     "value": 0.0,
+     "band": 0,
+     "rank": 77
+    },
+    "industry": {
+     "value": 0.53,
+     "band": 3,
+     "rank": 30
+    },
+    "invention": {
+     "value": 0.58,
+     "band": 3,
+     "rank": 17
+    },
+    "demand": {
+     "value": 0.46,
+     "band": 4,
+     "rank": 14
+    },
+    "emergence": {
+     "value": 0.355,
+     "band": 2,
+     "rank": 37
+    }
+   },
+   "flags": {
+    "code": "011",
+    "research": false,
+    "capability": true,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Commercialise now",
+    "text": "Industrial capability and demand are both present, but research is not emerging. The window depends on existing assets, not on new discovery."
+   }
+  },
+  {
+   "id": "stochastic-processes-and-financial-applications",
+   "name": "Stochastic processes and financial applications",
+   "level": "domain",
+   "definition": "Probability theory and stochastic modelling applied to derivatives and risk.",
+   "size": "L†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Mathematics & Decision Sciences"
+   ],
+   "domains": [
+    "Stochastic processes and financial applications"
+   ],
+   "subdomains": [
+    {
+     "name": "Quantum Mechanics and Applications",
+     "publishedRank": 11
+    },
+    {
+     "name": "Analytic Number Theory Research",
+     "publishedRank": 93
+    },
+    {
+     "name": "Nonlinear Dynamics and Pattern Formation",
+     "publishedRank": 94
+    },
+    {
+     "name": "Stochastic processes and financial applications",
+     "publishedRank": 134
+    }
+   ],
+   "themes": [
+    "Defence-adjacent capability",
+    "Financial services & regulation",
+    "Quantum technology",
+    "Semiconductors & microelectronics"
+   ],
+   "rank": 38,
+   "scores": {
+    "complexity": {
+     "value": 0.61,
+     "band": 3,
+     "rank": 28
+    },
+    "research": {
+     "value": 0.02,
+     "band": 0,
+     "rank": 71
+    },
+    "industry": {
+     "value": 0.41,
+     "band": 2,
+     "rank": 37
+    },
+    "invention": {
+     "value": 0.37,
+     "band": 2,
+     "rank": 31
+    },
+    "demand": {
+     "value": 0.41,
+     "band": 3,
+     "rank": 20
+    },
+    "emergence": {
+     "value": 0.353,
+     "band": 2,
+     "rank": 38
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "biofield-effects-and-biophysics",
+   "name": "Biofield Effects and Biophysics",
+   "level": "domain",
+   "definition": "Biophysical field effects on biological systems; a contested and heterogeneous literature.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Health & Medical Technology"
+   ],
+   "domains": [
+    "Biofield Effects and Biophysics"
+   ],
+   "subdomains": [
+    {
+     "name": "Biofield Effects and Biophysics",
+     "publishedRank": 75
+    }
+   ],
+   "themes": [],
+   "rank": 39,
+   "scores": {
+    "complexity": {
+     "value": 0.52,
+     "band": 2,
+     "rank": 33
+    },
+    "research": {
+     "value": 0.01,
+     "band": 0,
+     "rank": 72
+    },
+    "industry": {
+     "value": 0.49,
+     "band": 3,
+     "rank": 32
+    },
+    "invention": {
+     "value": 0.38,
+     "band": 2,
+     "rank": 28
+    },
+    "demand": {
+     "value": 0.31,
+     "band": 3,
+     "rank": 31
+    },
+    "emergence": {
+     "value": 0.35,
+     "band": 2,
+     "rank": 39
+    }
+   },
+   "flags": {
+    "code": "001",
+    "research": false,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Partner or import",
+    "text": "Demand exists with no domestic research or industrial base behind it. Meeting it locally means building from nothing."
+   }
+  },
+  {
+   "id": "indigenous-health-community-controlled-services",
+   "name": "Indigenous health & community-controlled services",
+   "level": "opportunity",
+   "definition": "Community-controlled health and social service delivery, workforce development and culturally governed data and evaluation. Buyers include Commonwealth and state health programs, land councils and philanthropic funders.",
+   "size": "M†",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Indigenous Health, Education, and Rights"
+   ],
+   "subdomains": [
+    {
+     "name": "Indigenous Health, Education, and Rights",
+     "publishedRank": 5
+    }
+   ],
+   "themes": [
+    "Indigenous economy"
+   ],
+   "rank": 40,
+   "scores": {
+    "complexity": {
+     "value": 0.45,
+     "band": 2,
+     "rank": 43
+    },
+    "research": {
+     "value": 0.26,
+     "band": 4,
+     "rank": 11
+    },
+    "industry": {
+     "value": 0.41,
+     "band": 2,
+     "rank": 35
+    },
+    "invention": {
+     "value": 0.27,
+     "band": 1,
+     "rank": 42
+    },
+    "demand": {
+     "value": 1.0,
+     "band": 4,
+     "rank": 1
+    },
+    "emergence": {
+     "value": 0.348,
+     "band": 2,
+     "rank": 40
+    }
+   },
+   "flags": {
+    "code": "101",
+    "research": true,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Build the base",
+    "text": "Research is emerging and demand exists, but the industrial and IP base does not. Value will be captured offshore unless the capability gap closes first."
+   }
+  },
+  {
+   "id": "hiv-prevention-therapeutics-response",
+   "name": "HIV prevention, therapeutics & response",
+   "level": "opportunity",
+   "definition": "HIV prevention programs, therapeutics and the epidemiology and service design behind them. End markets include national HIV programs, global health funders and clinical networks in the region.",
+   "size": "S†",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "HIV/AIDS Impact and Responses"
+   ],
+   "subdomains": [
+    {
+     "name": "HIV/AIDS Impact and Responses",
+     "publishedRank": 43
+    }
+   ],
+   "themes": [],
+   "rank": 41,
+   "scores": {
+    "complexity": {
+     "value": 0.46,
+     "band": 2,
+     "rank": 40
+    },
+    "research": {
+     "value": 0.17,
+     "band": 3,
+     "rank": 30
+    },
+    "industry": {
+     "value": 0.43,
+     "band": 2,
+     "rank": 34
+    },
+    "invention": {
+     "value": 0.32,
+     "band": 2,
+     "rank": 36
+    },
+    "demand": {
+     "value": 0.42,
+     "band": 3,
+     "rank": 17
+    },
+    "emergence": {
+     "value": 0.345,
+     "band": 2,
+     "rank": 41
+    }
+   },
+   "flags": {
+    "code": "101",
+    "research": true,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Build the base",
+    "text": "Research is emerging and demand exists, but the industrial and IP base does not. Value will be captured offshore unless the capability gap closes first."
+   }
+  },
+  {
+   "id": "urban-transport-and-accessibility",
+   "name": "Urban Transport and Accessibility",
+   "level": "domain",
+   "definition": "Transport network design, mode choice and equitable access to jobs and services.",
+   "size": "M†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Urban Transport and Accessibility"
+   ],
+   "subdomains": [
+    {
+     "name": "Urban Transport and Accessibility",
+     "publishedRank": 82
+    }
+   ],
+   "themes": [
+    "Infrastructure & construction"
+   ],
+   "rank": 42,
+   "scores": {
+    "complexity": {
+     "value": 0.47,
+     "band": 2,
+     "rank": 38
+    },
+    "research": {
+     "value": 0.2,
+     "band": 3,
+     "rank": 23
+    },
+    "industry": {
+     "value": 0.41,
+     "band": 2,
+     "rank": 38
+    },
+    "invention": {
+     "value": 0.15,
+     "band": 1,
+     "rank": 49
+    },
+    "demand": {
+     "value": 0.25,
+     "band": 2,
+     "rank": 41
+    },
+    "emergence": {
+     "value": 0.308,
+     "band": 2,
+     "rank": 42
+    }
+   },
+   "flags": {
+    "code": "100",
+    "research": true,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Early stage",
+    "text": "Research is emerging on its own. Neither industry structure nor demand supports investment yet. Monitor rather than fund."
+   }
+  },
+  {
+   "id": "agricultural-and-environmental-management",
+   "name": "Agricultural and Environmental Management",
+   "level": "domain",
+   "definition": "Farm system management balancing production against soil, water and biodiversity outcomes.",
+   "size": "M†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Agriculture & Food"
+   ],
+   "domains": [
+    "Agricultural and Environmental Management"
+   ],
+   "subdomains": [
+    {
+     "name": "Agricultural and Environmental Management",
+     "publishedRank": 73
+    }
+   ],
+   "themes": [
+    "Agrifood & protein"
+   ],
+   "rank": 43,
+   "scores": {
+    "complexity": {
+     "value": 0.13,
+     "band": 0,
+     "rank": 71
+    },
+    "research": {
+     "value": 0.07,
+     "band": 2,
+     "rank": 45
+    },
+    "industry": {
+     "value": 0.78,
+     "band": 4,
+     "rank": 10
+    },
+    "invention": {
+     "value": 0.22,
+     "band": 1,
+     "rank": 44
+    },
+    "demand": {
+     "value": 0.37,
+     "band": 3,
+     "rank": 24
+    },
+    "emergence": {
+     "value": 0.3,
+     "band": 2,
+     "rank": 43
+    }
+   },
+   "flags": {
+    "code": "001",
+    "research": false,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Partner or import",
+    "text": "Demand exists with no domestic research or industrial base behind it. Meeting it locally means building from nothing."
+   }
+  },
+  {
+   "id": "race-genetics-and-society",
+   "name": "Race, Genetics, and Society",
+   "level": "domain",
+   "definition": "The use and misuse of genetic categories in relation to race and social policy.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Race, Genetics, and Society"
+   ],
+   "subdomains": [
+    {
+     "name": "Race, Genetics, and Society",
+     "publishedRank": 116
+    }
+   ],
+   "themes": [],
+   "rank": 44,
+   "scores": {
+    "complexity": {
+     "value": 0.67,
+     "band": 3,
+     "rank": 25
+    },
+    "research": {
+     "value": 0.04,
+     "band": 1,
+     "rank": 56
+    },
+    "industry": {
+     "value": 0.37,
+     "band": 2,
+     "rank": 40
+    },
+    "invention": {
+     "value": 0.08,
+     "band": 0,
+     "rank": 61
+    },
+    "demand": {
+     "value": 0.12,
+     "band": 0,
+     "rank": 65
+    },
+    "emergence": {
+     "value": 0.29,
+     "band": 2,
+     "rank": 44
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "occupational-health-and-safety-in-workplaces",
+   "name": "Occupational Health and Safety in Workplaces",
+   "level": "domain",
+   "definition": "Safety management systems, regulation and safety culture in operational settings.",
+   "size": "M†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Occupational Health and Safety in Workplaces"
+   ],
+   "subdomains": [
+    {
+     "name": "Occupational Health and Safety in Workplaces",
+     "publishedRank": 62
+    }
+   ],
+   "themes": [],
+   "rank": 45,
+   "scores": {
+    "complexity": {
+     "value": 0.41,
+     "band": 1,
+     "rank": 49
+    },
+    "research": {
+     "value": 0.04,
+     "band": 1,
+     "rank": 55
+    },
+    "industry": {
+     "value": 0.41,
+     "band": 2,
+     "rank": 36
+    },
+    "invention": {
+     "value": 0.3,
+     "band": 2,
+     "rank": 39
+    },
+    "demand": {
+     "value": 0.42,
+     "band": 3,
+     "rank": 18
+    },
+    "emergence": {
+     "value": 0.29,
+     "band": 2,
+     "rank": 45
+    }
+   },
+   "flags": {
+    "code": "001",
+    "research": false,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Partner or import",
+    "text": "Demand exists with no domestic research or industrial base behind it. Meeting it locally means building from nothing."
+   }
+  },
+  {
+   "id": "digital-marketing-and-social-media",
+   "name": "Digital Marketing and Social Media",
+   "level": "domain",
+   "definition": "Platform advertising, audience measurement and social media marketing effectiveness.",
+   "size": "L†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Business, Economics & Finance"
+   ],
+   "domains": [
+    "Digital Marketing and Social Media"
+   ],
+   "subdomains": [
+    {
+     "name": "Occupational Health and Safety Research",
+     "publishedRank": 61
+    },
+    {
+     "name": "Community and Sustainable Development",
+     "publishedRank": 71
+    },
+    {
+     "name": "Digital Marketing and Social Media",
+     "publishedRank": 97
+    },
+    {
+     "name": "Job Satisfaction and Organizational Behavior",
+     "publishedRank": 98
+    }
+   ],
+   "themes": [
+    "Creative & cultural industries",
+    "Indigenous economy"
+   ],
+   "rank": 46,
+   "scores": {
+    "complexity": {
+     "value": 0.42,
+     "band": 1,
+     "rank": 45
+    },
+    "research": {
+     "value": 0.28,
+     "band": 4,
+     "rank": 7
+    },
+    "industry": {
+     "value": 0.35,
+     "band": 2,
+     "rank": 46
+    },
+    "invention": {
+     "value": 0.07,
+     "band": 0,
+     "rank": 62
+    },
+    "demand": {
+     "value": 0.26,
+     "band": 2,
+     "rank": 38
+    },
+    "emergence": {
+     "value": 0.28,
+     "band": 2,
+     "rank": 46
+    }
+   },
+   "flags": {
+    "code": "101",
+    "research": true,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Build the base",
+    "text": "Research is emerging and demand exists, but the industrial and IP base does not. Value will be captured offshore unless the capability gap closes first."
+   }
+  },
+  {
+   "id": "financial-crisis-of-the-21st-century",
+   "name": "Financial Crisis of the 21st Century",
+   "level": "domain",
+   "definition": "Causes, transmission and aftermath of modern financial crises.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Business, Economics & Finance"
+   ],
+   "domains": [
+    "Financial Crisis of the 21st Century"
+   ],
+   "subdomains": [
+    {
+     "name": "Financial Crisis of the 21st Century",
+     "publishedRank": 144
+    }
+   ],
+   "themes": [
+    "Financial services & regulation"
+   ],
+   "rank": 47,
+   "scores": {
+    "complexity": {
+     "value": 0.46,
+     "band": 2,
+     "rank": 39
+    },
+    "research": {
+     "value": 0.0,
+     "band": 0,
+     "rank": 78
+    },
+    "industry": {
+     "value": 0.28,
+     "band": 1,
+     "rank": 55
+    },
+    "invention": {
+     "value": 0.38,
+     "band": 2,
+     "rank": 29
+    },
+    "demand": {
+     "value": 0.21,
+     "band": 2,
+     "rank": 42
+    },
+    "emergence": {
+     "value": 0.28,
+     "band": 2,
+     "rank": 47
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "child-and-adolescent-psychosocial-and-emotional-development",
+   "name": "Child and Adolescent Psychosocial and Emotional Development",
+   "level": "domain",
+   "definition": "Developmental psychology, mental health and social-emotional learning in young people.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Child and Adolescent Psychosocial and Emotional Development"
+   ],
+   "subdomains": [
+    {
+     "name": "Child and Adolescent Psychosocial and Emotional Development",
+     "publishedRank": 142
+    }
+   ],
+   "themes": [
+    "Mental health & neuroscience"
+   ],
+   "rank": 48,
+   "scores": {
+    "complexity": {
+     "value": 0.42,
+     "band": 1,
+     "rank": 44
+    },
+    "research": {
+     "value": 0.29,
+     "band": 4,
+     "rank": 5
+    },
+    "industry": {
+     "value": 0.33,
+     "band": 1,
+     "rank": 48
+    },
+    "invention": {
+     "value": 0.0,
+     "band": 0,
+     "rank": 70
+    },
+    "demand": {
+     "value": 0.39,
+     "band": 3,
+     "rank": 21
+    },
+    "emergence": {
+     "value": 0.26,
+     "band": 2,
+     "rank": 48
+    }
+   },
+   "flags": {
+    "code": "101",
+    "research": true,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Build the base",
+    "text": "Research is emerging and demand exists, but the industrial and IP base does not. Value will be captured offshore unless the capability gap closes first."
+   }
+  },
+  {
+   "id": "migration-and-labor-dynamics",
+   "name": "Migration and Labor Dynamics",
+   "level": "domain",
+   "definition": "Migration flows, labour market integration and workforce mobility.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Migration and Labor Dynamics"
+   ],
+   "subdomains": [
+    {
+     "name": "Migration and Labor Dynamics",
+     "publishedRank": 60
+    }
+   ],
+   "themes": [],
+   "rank": 49,
+   "scores": {
+    "complexity": {
+     "value": 0.38,
+     "band": 1,
+     "rank": 53
+    },
+    "research": {
+     "value": 0.2,
+     "band": 3,
+     "rank": 22
+    },
+    "industry": {
+     "value": 0.19,
+     "band": 0,
+     "rank": 74
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": 0.39,
+     "band": 3,
+     "rank": 22
+    },
+    "emergence": {
+     "value": 0.257,
+     "band": 1,
+     "rank": 49
+    }
+   },
+   "flags": {
+    "code": "101",
+    "research": true,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Build the base",
+    "text": "Research is emerging and demand exists, but the industrial and IP base does not. Value will be captured offshore unless the capability gap closes first."
+   }
+  },
+  {
+   "id": "social-media-and-politics",
+   "name": "Social Media and Politics",
+   "level": "domain",
+   "definition": "Political communication, misinformation and mobilisation on social platforms.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Social Media and Politics"
+   ],
+   "subdomains": [
+    {
+     "name": "Social Media and Politics",
+     "publishedRank": 110
+    }
+   ],
+   "themes": [],
+   "rank": 50,
+   "scores": {
+    "complexity": {
+     "value": 0.41,
+     "band": 1,
+     "rank": 50
+    },
+    "research": {
+     "value": 0.24,
+     "band": 4,
+     "rank": 15
+    },
+    "industry": {
+     "value": 0.2,
+     "band": 0,
+     "rank": 72
+    },
+    "invention": {
+     "value": 0.16,
+     "band": 1,
+     "rank": 48
+    },
+    "demand": {
+     "value": 0.14,
+     "band": 1,
+     "rank": 62
+    },
+    "emergence": {
+     "value": 0.253,
+     "band": 1,
+     "rank": 50
+    }
+   },
+   "flags": {
+    "code": "100",
+    "research": true,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Early stage",
+    "text": "Research is emerging on its own. Neither industry structure nor demand supports investment yet. Monitor rather than fund."
+   }
+  },
+  {
+   "id": "ethics-and-bioethics-in-healthcare",
+   "name": "Ethics and bioethics in healthcare",
+   "level": "domain",
+   "definition": "Clinical ethics, research ethics, consent and resource allocation in health.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Ethics and bioethics in healthcare"
+   ],
+   "subdomains": [
+    {
+     "name": "Ethics and bioethics in healthcare",
+     "publishedRank": 137
+    }
+   ],
+   "themes": [],
+   "rank": 51,
+   "scores": {
+    "complexity": {
+     "value": 0.53,
+     "band": 2,
+     "rank": 32
+    },
+    "research": {
+     "value": 0.01,
+     "band": 0,
+     "rank": 74
+    },
+    "industry": {
+     "value": 0.36,
+     "band": 2,
+     "rank": 42
+    },
+    "invention": {
+     "value": 0.09,
+     "band": 0,
+     "rank": 59
+    },
+    "demand": {
+     "value": 0.07,
+     "band": 0,
+     "rank": 75
+    },
+    "emergence": {
+     "value": 0.248,
+     "band": 1,
+     "rank": 51
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "politics-and-society-in-latin-america",
+   "name": "Politics and Society in Latin America",
+   "level": "domain",
+   "definition": "Political institutions, social movements and governance across Latin America.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Politics and Society in Latin America"
+   ],
+   "subdomains": [
+    {
+     "name": "Politics and Society in Latin America",
+     "publishedRank": 80
+    }
+   ],
+   "themes": [],
+   "rank": 52,
+   "scores": {
+    "complexity": {
+     "value": 0.32,
+     "band": 0,
+     "rank": 60
+    },
+    "research": {
+     "value": 0.06,
+     "band": 1,
+     "rank": 50
+    },
+    "industry": {
+     "value": 0.4,
+     "band": 2,
+     "rank": 39
+    },
+    "invention": {
+     "value": 0.21,
+     "band": 1,
+     "rank": 45
+    },
+    "demand": {
+     "value": 0.33,
+     "band": 3,
+     "rank": 29
+    },
+    "emergence": {
+     "value": 0.248,
+     "band": 1,
+     "rank": 52
+    }
+   },
+   "flags": {
+    "code": "001",
+    "research": false,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Partner or import",
+    "text": "Demand exists with no domestic research or industrial base behind it. Meeting it locally means building from nothing."
+   }
+  },
+  {
+   "id": "social-representations-and-identity",
+   "name": "Social Representations and Identity",
+   "level": "domain",
+   "definition": "How groups construct shared meaning and identity, and the methods used to study it.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Social Representations and Identity"
+   ],
+   "subdomains": [
+    {
+     "name": "Social Representations and Identity",
+     "publishedRank": 86
+    }
+   ],
+   "themes": [],
+   "rank": 53,
+   "scores": {
+    "complexity": {
+     "value": 0.48,
+     "band": 2,
+     "rank": 36
+    },
+    "research": {
+     "value": 0.06,
+     "band": 1,
+     "rank": 51
+    },
+    "industry": {
+     "value": 0.29,
+     "band": 1,
+     "rank": 52
+    },
+    "invention": {
+     "value": 0.14,
+     "band": 1,
+     "rank": 50
+    },
+    "demand": {
+     "value": 0.3,
+     "band": 2,
+     "rank": 33
+    },
+    "emergence": {
+     "value": 0.243,
+     "band": 1,
+     "rank": 53
+    }
+   },
+   "flags": {
+    "code": "001",
+    "research": false,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Partner or import",
+    "text": "Demand exists with no domestic research or industrial base behind it. Meeting it locally means building from nothing."
+   }
+  },
+  {
+   "id": "education-export-edtech",
+   "name": "Education export & edtech",
+   "level": "opportunity",
+   "definition": "International education delivery, curriculum and assessment services, and the platforms that carry them. End markets include overseas students and institutions, education ministries and corporate training buyers.",
+   "size": "XL",
+   "priority": true,
+   "scoreBasis": "pillar scores are the max across constituent domains, per source docx footnote",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Education Systems and Policy"
+   ],
+   "subdomains": [
+    {
+     "name": "Education Systems and Policy",
+     "publishedRank": 12
+    },
+    {
+     "name": "Online and Blended Learning",
+     "publishedRank": 25
+    },
+    {
+     "name": "Educational Innovations and Challenges",
+     "publishedRank": 35
+    },
+    {
+     "name": "Educational Challenges and Innovations",
+     "publishedRank": 47
+    },
+    {
+     "name": "Multilingual Education and Policy",
+     "publishedRank": 48
+    },
+    {
+     "name": "Teacher Professional Development and Motivation",
+     "publishedRank": 49
+    },
+    {
+     "name": "Education Practices and Evaluation",
+     "publishedRank": 89
+    }
+   ],
+   "themes": [
+    "Digital health",
+    "Education & skills export"
+   ],
+   "rank": 54,
+   "scores": {
+    "complexity": {
+     "value": 0.42,
+     "band": 1,
+     "rank": 46
+    },
+    "research": {
+     "value": 0.24,
+     "band": 4,
+     "rank": 12
+    },
+    "industry": {
+     "value": 0.23,
+     "band": 1,
+     "rank": 63
+    },
+    "invention": {
+     "value": 0.07,
+     "band": 0,
+     "rank": 63
+    },
+    "demand": {
+     "value": 0.92,
+     "band": 4,
+     "rank": 3
+    },
+    "emergence": {
+     "value": 0.24,
+     "band": 1,
+     "rank": 54
+    }
+   },
+   "flags": {
+    "code": "101",
+    "research": true,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Build the base",
+    "text": "Research is emerging and demand exists, but the industrial and IP base does not. Value will be captured offshore unless the capability gap closes first."
+   }
+  },
+  {
+   "id": "historical-psychiatry-and-medical-practices",
+   "name": "Historical Psychiatry and Medical Practices",
+   "level": "domain",
+   "definition": "The history of psychiatry, asylums and changing medical practice.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Arts, Humanities & Culture"
+   ],
+   "domains": [
+    "Historical Psychiatry and Medical Practices"
+   ],
+   "subdomains": [
+    {
+     "name": "Historical Psychiatry and Medical Practices",
+     "publishedRank": 128
+    }
+   ],
+   "themes": [],
+   "rank": 55,
+   "scores": {
+    "complexity": {
+     "value": 0.45,
+     "band": 2,
+     "rank": 42
+    },
+    "research": {
+     "value": 0.02,
+     "band": 0,
+     "rank": 66
+    },
+    "industry": {
+     "value": 0.36,
+     "band": 2,
+     "rank": 43
+    },
+    "invention": {
+     "value": 0.11,
+     "band": 1,
+     "rank": 55
+    },
+    "demand": {
+     "value": 0.08,
+     "band": 0,
+     "rank": 73
+    },
+    "emergence": {
+     "value": 0.235,
+     "band": 1,
+     "rank": 55
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "balkans-history-politics-society",
+   "name": "Balkans: History, Politics, Society",
+   "level": "domain",
+   "definition": "Modern Balkan history, state formation and post-conflict politics.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Balkans: History, Politics, Society"
+   ],
+   "subdomains": [
+    {
+     "name": "Balkans: History, Politics, Society",
+     "publishedRank": 95
+    }
+   ],
+   "themes": [],
+   "rank": 56,
+   "scores": {
+    "complexity": {
+     "value": 0.39,
+     "band": 1,
+     "rank": 51
+    },
+    "research": {
+     "value": 0.06,
+     "band": 1,
+     "rank": 48
+    },
+    "industry": {
+     "value": 0.28,
+     "band": 1,
+     "rank": 53
+    },
+    "invention": {
+     "value": 0.2,
+     "band": 1,
+     "rank": 47
+    },
+    "demand": {
+     "value": 0.26,
+     "band": 2,
+     "rank": 37
+    },
+    "emergence": {
+     "value": 0.233,
+     "band": 1,
+     "rank": 56
+    }
+   },
+   "flags": {
+    "code": "001",
+    "research": false,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Partner or import",
+    "text": "Demand exists with no domestic research or industrial base behind it. Meeting it locally means building from nothing."
+   }
+  },
+  {
+   "id": "higher-education-and-sustainability",
+   "name": "Higher Education and Sustainability",
+   "level": "domain",
+   "definition": "University teaching, governance and the sustainability agenda within tertiary institutions.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Higher Education and Sustainability"
+   ],
+   "subdomains": [
+    {
+     "name": "Higher Education and Sustainability",
+     "publishedRank": 63
+    }
+   ],
+   "themes": [
+    "Education & skills export"
+   ],
+   "rank": 57,
+   "scores": {
+    "complexity": {
+     "value": 0.52,
+     "band": 2,
+     "rank": 34
+    },
+    "research": {
+     "value": 0.01,
+     "band": 0,
+     "rank": 75
+    },
+    "industry": {
+     "value": 0.27,
+     "band": 1,
+     "rank": 57
+    },
+    "invention": {
+     "value": 0.13,
+     "band": 1,
+     "rank": 51
+    },
+    "demand": {
+     "value": 0.63,
+     "band": 4,
+     "rank": 8
+    },
+    "emergence": {
+     "value": 0.233,
+     "band": 1,
+     "rank": 57
+    }
+   },
+   "flags": {
+    "code": "001",
+    "research": false,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Partner or import",
+    "text": "Demand exists with no domestic research or industrial base behind it. Meeting it locally means building from nothing."
+   }
+  },
+  {
+   "id": "geological-and-geochemical-analysis",
+   "name": "Geological and Geochemical Analysis",
+   "level": "domain",
+   "definition": "Geochemical characterisation of rocks and ores, including analytical and isotopic methods.",
+   "size": "M†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Mining & Earth Resources"
+   ],
+   "domains": [
+    "Geological and Geochemical Analysis"
+   ],
+   "subdomains": [
+    {
+     "name": "Geological and Geochemical Analysis",
+     "publishedRank": 143
+    }
+   ],
+   "themes": [
+    "Critical minerals & battery supply chain",
+    "Mining & resources"
+   ],
+   "rank": 58,
+   "scores": {
+    "complexity": {
+     "value": 0.0,
+     "band": 0,
+     "rank": 72
+    },
+    "research": {
+     "value": 0.1,
+     "band": 2,
+     "rank": 40
+    },
+    "industry": {
+     "value": 0.0,
+     "band": 0,
+     "rank": 81
+    },
+    "invention": {
+     "value": 0.82,
+     "band": 4,
+     "rank": 5
+    },
+    "demand": {
+     "value": 0.69,
+     "band": 4,
+     "rank": 7
+    },
+    "emergence": {
+     "value": 0.23,
+     "band": 1,
+     "rank": 58
+    }
+   },
+   "flags": {
+    "code": "111",
+    "research": true,
+    "capability": true,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Scale",
+    "text": "Emerging research, existing industrial capability and global demand all register. This is the only combination where the case does not depend on fixing something first."
+   }
+  },
+  {
+   "id": "elite-sociology-and-global-capitalism",
+   "name": "Elite Sociology and Global Capitalism",
+   "level": "domain",
+   "definition": "Elite formation, wealth concentration and transnational capital.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Elite Sociology and Global Capitalism"
+   ],
+   "subdomains": [
+    {
+     "name": "Elite Sociology and Global Capitalism",
+     "publishedRank": 139
+    }
+   ],
+   "themes": [],
+   "rank": 59,
+   "scores": {
+    "complexity": {
+     "value": 0.48,
+     "band": 2,
+     "rank": 35
+    },
+    "research": {
+     "value": 0.02,
+     "band": 0,
+     "rank": 64
+    },
+    "industry": {
+     "value": 0.25,
+     "band": 1,
+     "rank": 60
+    },
+    "invention": {
+     "value": 0.12,
+     "band": 1,
+     "rank": 52
+    },
+    "demand": {
+     "value": 0.02,
+     "band": 0,
+     "rank": 80
+    },
+    "emergence": {
+     "value": 0.218,
+     "band": 1,
+     "rank": 59
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "gender-politics-and-representation",
+   "name": "Gender Politics and Representation",
+   "level": "domain",
+   "definition": "Gender in political institutions, media representation and public life.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Gender Politics and Representation"
+   ],
+   "subdomains": [
+    {
+     "name": "Gender Politics and Representation",
+     "publishedRank": 119
+    }
+   ],
+   "themes": [],
+   "rank": 60,
+   "scores": {
+    "complexity": {
+     "value": 0.42,
+     "band": 1,
+     "rank": 47
+    },
+    "research": {
+     "value": 0.13,
+     "band": 2,
+     "rank": 34
+    },
+    "industry": {
+     "value": 0.19,
+     "band": 0,
+     "rank": 73
+    },
+    "invention": {
+     "value": 0.11,
+     "band": 1,
+     "rank": 54
+    },
+    "demand": {
+     "value": 0.11,
+     "band": 0,
+     "rank": 67
+    },
+    "emergence": {
+     "value": 0.213,
+     "band": 1,
+     "rank": 60
+    }
+   },
+   "flags": {
+    "code": "100",
+    "research": true,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Early stage",
+    "text": "Research is emerging on its own. Neither industry structure nor demand supports investment yet. Monitor rather than fund."
+   }
+  },
+  {
+   "id": "islamic-studies-and-history",
+   "name": "Islamic Studies and History",
+   "level": "domain",
+   "definition": "Islamic thought, history and contemporary Muslim societies.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Islamic Studies and History"
+   ],
+   "subdomains": [
+    {
+     "name": "Islamic Studies and History",
+     "publishedRank": 125
+    }
+   ],
+   "themes": [],
+   "rank": 61,
+   "scores": {
+    "complexity": {
+     "value": 0.35,
+     "band": 0,
+     "rank": 57
+    },
+    "research": {
+     "value": 0.08,
+     "band": 2,
+     "rank": 43
+    },
+    "industry": {
+     "value": 0.2,
+     "band": 0,
+     "rank": 70
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": 0.07,
+     "band": 0,
+     "rank": 77
+    },
+    "emergence": {
+     "value": 0.21,
+     "band": 1,
+     "rank": 61
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "arctic-and-russian-policy-studies",
+   "name": "Arctic and Russian Policy Studies",
+   "level": "domain",
+   "definition": "Arctic governance, resource politics and Russian foreign and domestic policy.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Arctic and Russian Policy Studies"
+   ],
+   "subdomains": [
+    {
+     "name": "Arctic and Russian Policy Studies",
+     "publishedRank": 126
+    }
+   ],
+   "themes": [],
+   "rank": 62,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": 0.23,
+     "band": 3,
+     "rank": 17
+    },
+    "industry": {
+     "value": 0.29,
+     "band": 1,
+     "rank": 51
+    },
+    "invention": {
+     "value": 0.1,
+     "band": 1,
+     "rank": 56
+    },
+    "demand": {
+     "value": 0.09,
+     "band": 0,
+     "rank": 71
+    },
+    "emergence": {
+     "value": 0.207,
+     "band": 1,
+     "rank": 62
+    }
+   },
+   "flags": {
+    "code": "100",
+    "research": true,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Early stage",
+    "text": "Research is emerging on its own. Neither industry structure nor demand supports investment yet. Monitor rather than fund."
+   }
+  },
+  {
+   "id": "corporate-finance-and-governance",
+   "name": "Corporate Finance and Governance",
+   "level": "domain",
+   "definition": "Capital structure, board behaviour, disclosure and corporate control.",
+   "size": "M†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Business, Economics & Finance"
+   ],
+   "domains": [
+    "Corporate Finance and Governance"
+   ],
+   "subdomains": [
+    {
+     "name": "Corporate Finance and Governance",
+     "publishedRank": 55
+    },
+    {
+     "name": "Market Dynamics and Volatility",
+     "publishedRank": 92
+    },
+    {
+     "name": "Sociopolitical Dynamics in Nepal",
+     "publishedRank": 127
+    },
+    {
+     "name": "Global Financial Regulation and Crises",
+     "publishedRank": 145
+    }
+   ],
+   "themes": [
+    "Financial services & regulation"
+   ],
+   "rank": 63,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": 0.19,
+     "band": 3,
+     "rank": 25
+    },
+    "industry": {
+     "value": 0.36,
+     "band": 2,
+     "rank": 41
+    },
+    "invention": {
+     "value": 0.06,
+     "band": 0,
+     "rank": 64
+    },
+    "demand": {
+     "value": 0.3,
+     "band": 2,
+     "rank": 32
+    },
+    "emergence": {
+     "value": 0.203,
+     "band": 1,
+     "rank": 63
+    }
+   },
+   "flags": {
+    "code": "101",
+    "research": true,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Build the base",
+    "text": "Research is emerging and demand exists, but the industrial and IP base does not. Value will be captured offshore unless the capability gap closes first."
+   }
+  },
+  {
+   "id": "martial-arts-techniques-psychology-and-education",
+   "name": "Martial Arts: Techniques, Psychology, and Education",
+   "level": "domain",
+   "definition": "Combat sport technique, athlete psychology and martial arts pedagogy.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Martial Arts: Techniques, Psychology, and Education"
+   ],
+   "subdomains": [
+    {
+     "name": "Martial Arts: Techniques, Psychology, and Education",
+     "publishedRank": 54
+    }
+   ],
+   "themes": [
+    "Sports science"
+   ],
+   "rank": 64,
+   "scores": {
+    "complexity": {
+     "value": 0.37,
+     "band": 1,
+     "rank": 55
+    },
+    "research": {
+     "value": 0.02,
+     "band": 0,
+     "rank": 67
+    },
+    "industry": {
+     "value": 0.22,
+     "band": 0,
+     "rank": 66
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": 0.7,
+     "band": 4,
+     "rank": 6
+    },
+    "emergence": {
+     "value": 0.203,
+     "band": 1,
+     "rank": 64
+    }
+   },
+   "flags": {
+    "code": "001",
+    "research": false,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Partner or import",
+    "text": "Demand exists with no domestic research or industrial base behind it. Meeting it locally means building from nothing."
+   }
+  },
+  {
+   "id": "art-technology-and-culture",
+   "name": "Art, Technology, and Culture",
+   "level": "domain",
+   "definition": "Digital and media art practice and the cultural effects of new technologies.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Arts, Humanities & Culture"
+   ],
+   "domains": [
+    "Art, Technology, and Culture"
+   ],
+   "subdomains": [
+    {
+     "name": "Art, Technology, and Culture",
+     "publishedRank": 114
+    }
+   ],
+   "themes": [
+    "Creative & cultural industries"
+   ],
+   "rank": 65,
+   "scores": {
+    "complexity": {
+     "value": 0.29,
+     "band": 0,
+     "rank": 64
+    },
+    "research": {
+     "value": 0.03,
+     "band": 1,
+     "rank": 57
+    },
+    "industry": {
+     "value": 0.27,
+     "band": 1,
+     "rank": 56
+    },
+    "invention": {
+     "value": 0.2,
+     "band": 1,
+     "rank": 46
+    },
+    "demand": {
+     "value": 0.13,
+     "band": 1,
+     "rank": 63
+    },
+    "emergence": {
+     "value": 0.198,
+     "band": 0,
+     "rank": 65
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "australian-history-and-society",
+   "name": "Australian History and Society",
+   "level": "domain",
+   "definition": "Australian historiography, national identity, settlement and social change.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Australian History and Society"
+   ],
+   "subdomains": [
+    {
+     "name": "Social and Educational Sciences",
+     "publishedRank": 102
+    },
+    {
+     "name": "Australian History and Society",
+     "publishedRank": 106
+    },
+    {
+     "name": "Pleistocene-Era Hominins and Archaeology",
+     "publishedRank": 108
+    },
+    {
+     "name": "Reformation and Early Modern Christianity",
+     "publishedRank": 111
+    },
+    {
+     "name": "Latin American history and culture",
+     "publishedRank": 131
+    }
+   ],
+   "themes": [
+    "Creative & cultural industries",
+    "Indigenous economy"
+   ],
+   "rank": 66,
+   "scores": {
+    "complexity": {
+     "value": 0.28,
+     "band": 0,
+     "rank": 65
+    },
+    "research": {
+     "value": 0.19,
+     "band": 3,
+     "rank": 24
+    },
+    "industry": {
+     "value": 0.22,
+     "band": 0,
+     "rank": 65
+    },
+    "invention": {
+     "value": 0.09,
+     "band": 0,
+     "rank": 57
+    },
+    "demand": {
+     "value": 0.15,
+     "band": 1,
+     "rank": 58
+    },
+    "emergence": {
+     "value": 0.195,
+     "band": 0,
+     "rank": 66
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "comparative-constitutional-jurisprudence-studies",
+   "name": "Comparative constitutional jurisprudence studies",
+   "level": "domain",
+   "definition": "Comparative constitutional design, judicial review and rights adjudication.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Comparative constitutional jurisprudence studies"
+   ],
+   "subdomains": [
+    {
+     "name": "Comparative constitutional jurisprudence studies",
+     "publishedRank": 120
+    }
+   ],
+   "themes": [],
+   "rank": 67,
+   "scores": {
+    "complexity": {
+     "value": 0.38,
+     "band": 1,
+     "rank": 52
+    },
+    "research": {
+     "value": 0.02,
+     "band": 0,
+     "rank": 63
+    },
+    "industry": {
+     "value": 0.26,
+     "band": 1,
+     "rank": 59
+    },
+    "invention": {
+     "value": 0.09,
+     "band": 0,
+     "rank": 58
+    },
+    "demand": {
+     "value": 0.16,
+     "band": 1,
+     "rank": 55
+    },
+    "emergence": {
+     "value": 0.188,
+     "band": 0,
+     "rank": 67
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "italian-fascism-and-post-war-society",
+   "name": "Italian Fascism and Post-war Society",
+   "level": "domain",
+   "definition": "Fascist-era Italy and its post-war social and political legacy.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Italian Fascism and Post-war Society"
+   ],
+   "subdomains": [
+    {
+     "name": "Italian Fascism and Post-war Society",
+     "publishedRank": 133
+    }
+   ],
+   "themes": [],
+   "rank": 68,
+   "scores": {
+    "complexity": {
+     "value": 0.42,
+     "band": 1,
+     "rank": 48
+    },
+    "research": {
+     "value": 0.0,
+     "band": 0,
+     "rank": 80
+    },
+    "industry": {
+     "value": 0.2,
+     "band": 0,
+     "rank": 71
+    },
+    "invention": {
+     "value": 0.12,
+     "band": 1,
+     "rank": 53
+    },
+    "demand": {
+     "value": 0.09,
+     "band": 0,
+     "rank": 72
+    },
+    "emergence": {
+     "value": 0.185,
+     "band": 0,
+     "rank": 68
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "cinema-and-media-studies",
+   "name": "Cinema and Media Studies",
+   "level": "domain",
+   "definition": "Film theory, screen production and the analysis of media industries.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Arts, Humanities & Culture"
+   ],
+   "domains": [
+    "Cinema and Media Studies"
+   ],
+   "subdomains": [
+    {
+     "name": "Cinema and Media Studies",
+     "publishedRank": 115
+    }
+   ],
+   "themes": [
+    "Creative & cultural industries"
+   ],
+   "rank": 69,
+   "scores": {
+    "complexity": {
+     "value": 0.21,
+     "band": 0,
+     "rank": 69
+    },
+    "research": {
+     "value": 0.06,
+     "band": 1,
+     "rank": 49
+    },
+    "industry": {
+     "value": 0.28,
+     "band": 1,
+     "rank": 54
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": 0.1,
+     "band": 0,
+     "rank": 69
+    },
+    "emergence": {
+     "value": 0.183,
+     "band": 0,
+     "rank": 69
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "african-sexualities-and-lgbtq-issues",
+   "name": "African Sexualities and LGBTQ+ Issues",
+   "level": "domain",
+   "definition": "Sexuality, gender diversity and rights across African contexts.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "African Sexualities and LGBTQ+ Issues"
+   ],
+   "subdomains": [
+    {
+     "name": "African Sexualities and LGBTQ+ Issues",
+     "publishedRank": 129
+    }
+   ],
+   "themes": [],
+   "rank": 70,
+   "scores": {
+    "complexity": {
+     "value": 0.3,
+     "band": 0,
+     "rank": 63
+    },
+    "research": {
+     "value": 0.04,
+     "band": 1,
+     "rank": 53
+    },
+    "industry": {
+     "value": 0.2,
+     "band": 0,
+     "rank": 68
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": 0.07,
+     "band": 0,
+     "rank": 74
+    },
+    "emergence": {
+     "value": 0.18,
+     "band": 0,
+     "rank": 70
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "historical-education-studies-worldwide",
+   "name": "Historical Education Studies Worldwide",
+   "level": "domain",
+   "definition": "Comparative history of schooling systems and educational thought.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Historical Education Studies Worldwide"
+   ],
+   "subdomains": [
+    {
+     "name": "Historical Education Studies Worldwide",
+     "publishedRank": 113
+    }
+   ],
+   "themes": [],
+   "rank": 71,
+   "scores": {
+    "complexity": {
+     "value": 0.33,
+     "band": 0,
+     "rank": 59
+    },
+    "research": {
+     "value": 0.01,
+     "band": 0,
+     "rank": 76
+    },
+    "industry": {
+     "value": 0.33,
+     "band": 1,
+     "rank": 49
+    },
+    "invention": {
+     "value": 0.04,
+     "band": 0,
+     "rank": 66
+    },
+    "demand": {
+     "value": 0.26,
+     "band": 2,
+     "rank": 39
+    },
+    "emergence": {
+     "value": 0.178,
+     "band": 0,
+     "rank": 71
+    }
+   },
+   "flags": {
+    "code": "001",
+    "research": false,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Partner or import",
+    "text": "Demand exists with no domestic research or industrial base behind it. Meeting it locally means building from nothing."
+   }
+  },
+  {
+   "id": "european-history-and-politics",
+   "name": "European history and politics",
+   "level": "domain",
+   "definition": "Modern European political history, integration and state development.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "European history and politics"
+   ],
+   "subdomains": [
+    {
+     "name": "European history and politics",
+     "publishedRank": 122
+    }
+   ],
+   "themes": [],
+   "rank": 72,
+   "scores": {
+    "complexity": {
+     "value": 0.31,
+     "band": 0,
+     "rank": 62
+    },
+    "research": {
+     "value": 0.02,
+     "band": 0,
+     "rank": 65
+    },
+    "industry": {
+     "value": 0.2,
+     "band": 0,
+     "rank": 69
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": 0.12,
+     "band": 0,
+     "rank": 64
+    },
+    "emergence": {
+     "value": 0.177,
+     "band": 0,
+     "rank": 72
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "geography-and-education-methods",
+   "name": "Geography and Education Methods",
+   "level": "domain",
+   "definition": "Geographical education, spatial thinking and fieldwork pedagogy.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Geography and Education Methods"
+   ],
+   "subdomains": [
+    {
+     "name": "Geography and Education Methods",
+     "publishedRank": 146
+    }
+   ],
+   "themes": [],
+   "rank": 73,
+   "scores": {
+    "complexity": {
+     "value": 0.37,
+     "band": 1,
+     "rank": 54
+    },
+    "research": {
+     "value": 0.0,
+     "band": 0,
+     "rank": 79
+    },
+    "industry": {
+     "value": 0.16,
+     "band": 0,
+     "rank": 76
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": 0.34,
+     "band": 3,
+     "rank": 28
+    },
+    "emergence": {
+     "value": 0.177,
+     "band": 0,
+     "rank": 73
+    }
+   },
+   "flags": {
+    "code": "001",
+    "research": false,
+    "capability": false,
+    "demand": true
+   },
+   "archetype": {
+    "name": "Partner or import",
+    "text": "Demand exists with no domestic research or industrial base behind it. Meeting it locally means building from nothing."
+   }
+  },
+  {
+   "id": "religion-society-and-development",
+   "name": "Religion, Society, and Development",
+   "level": "domain",
+   "definition": "Religion's role in social organisation, welfare provision and development outcomes.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Religion, Society, and Development"
+   ],
+   "subdomains": [
+    {
+     "name": "Religion, Society, and Development",
+     "publishedRank": 138
+    }
+   ],
+   "themes": [],
+   "rank": 74,
+   "scores": {
+    "complexity": {
+     "value": 0.35,
+     "band": 0,
+     "rank": 58
+    },
+    "research": {
+     "value": 0.08,
+     "band": 2,
+     "rank": 44
+    },
+    "industry": {
+     "value": 0.24,
+     "band": 1,
+     "rank": 62
+    },
+    "invention": {
+     "value": 0.01,
+     "band": 0,
+     "rank": 69
+    },
+    "demand": {
+     "value": 0.05,
+     "band": 0,
+     "rank": 79
+    },
+    "emergence": {
+     "value": 0.17,
+     "band": 0,
+     "rank": 74
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "historical-studies-and-socio-cultural-analysis",
+   "name": "Historical Studies and Socio-cultural Analysis",
+   "level": "domain",
+   "definition": "Social and cultural history across periods and regions.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Arts, Humanities & Culture"
+   ],
+   "domains": [
+    "Historical Studies and Socio-cultural Analysis"
+   ],
+   "subdomains": [
+    {
+     "name": "Historical Studies and Socio-cultural Analysis",
+     "publishedRank": 130
+    }
+   ],
+   "themes": [],
+   "rank": 75,
+   "scores": {
+    "complexity": {
+     "value": 0.28,
+     "band": 0,
+     "rank": 66
+    },
+    "research": {
+     "value": 0.03,
+     "band": 1,
+     "rank": 59
+    },
+    "industry": {
+     "value": 0.25,
+     "band": 1,
+     "rank": 61
+    },
+    "invention": {
+     "value": 0.01,
+     "band": 0,
+     "rank": 68
+    },
+    "demand": {
+     "value": 0.16,
+     "band": 1,
+     "rank": 56
+    },
+    "emergence": {
+     "value": 0.143,
+     "band": 0,
+     "rank": 75
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "asian-studies-and-history",
+   "name": "Asian Studies and History",
+   "level": "domain",
+   "definition": "Regional history, politics and society across Asia.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Asian Studies and History"
+   ],
+   "subdomains": [
+    {
+     "name": "Asian Studies and History",
+     "publishedRank": 124
+    }
+   ],
+   "themes": [],
+   "rank": 76,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": 0.21,
+     "band": 3,
+     "rank": 19
+    },
+    "industry": {
+     "value": 0.17,
+     "band": 0,
+     "rank": 75
+    },
+    "invention": {
+     "value": 0.03,
+     "band": 0,
+     "rank": 67
+    },
+    "demand": {
+     "value": 0.2,
+     "band": 2,
+     "rank": 44
+    },
+    "emergence": {
+     "value": 0.137,
+     "band": 0,
+     "rank": 76
+    }
+   },
+   "flags": {
+    "code": "100",
+    "research": true,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Early stage",
+    "text": "Research is emerging on its own. Neither industry structure nor demand supports investment yet. Monitor rather than fund."
+   }
+  },
+  {
+   "id": "crime-illicit-activities-and-governance",
+   "name": "Crime, Illicit Activities, and Governance",
+   "level": "domain",
+   "definition": "Organised crime, illicit markets and the governance responses to them.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Crime, Illicit Activities, and Governance"
+   ],
+   "subdomains": [
+    {
+     "name": "Crime, Illicit Activities, and Governance",
+     "publishedRank": 123
+    }
+   ],
+   "themes": [
+    "Financial services & regulation"
+   ],
+   "rank": 77,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": 0.12,
+     "band": 2,
+     "rank": 36
+    },
+    "industry": {
+     "value": 0.21,
+     "band": 0,
+     "rank": 67
+    },
+    "invention": {
+     "value": 0.04,
+     "band": 0,
+     "rank": 65
+    },
+    "demand": {
+     "value": 0.19,
+     "band": 1,
+     "rank": 47
+    },
+    "emergence": {
+     "value": 0.123,
+     "band": 0,
+     "rank": 77
+    }
+   },
+   "flags": {
+    "code": "100",
+    "research": true,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "Early stage",
+    "text": "Research is emerging on its own. Neither industry structure nor demand supports investment yet. Monitor rather than fund."
+   }
+  },
+  {
+   "id": "legal-principles-and-applications",
+   "name": "Legal principles and applications",
+   "level": "domain",
+   "definition": "Doctrinal legal analysis across contract, tort, statutory interpretation and practice.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Legal principles and applications"
+   ],
+   "subdomains": [
+    {
+     "name": "Legal principles and applications",
+     "publishedRank": 118
+    }
+   ],
+   "themes": [],
+   "rank": 78,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": 0.04,
+     "band": 1,
+     "rank": 54
+    },
+    "industry": {
+     "value": 0.23,
+     "band": 1,
+     "rank": 64
+    },
+    "invention": {
+     "value": 0.08,
+     "band": 0,
+     "rank": 60
+    },
+    "demand": {
+     "value": 0.18,
+     "band": 1,
+     "rank": 51
+    },
+    "emergence": {
+     "value": 0.117,
+     "band": 0,
+     "rank": 78
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "feminist-theory-and-gender-studies",
+   "name": "Feminist Theory and Gender Studies",
+   "level": "domain",
+   "definition": "Feminist theory, gendered power and interdisciplinary gender scholarship.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Feminist Theory and Gender Studies"
+   ],
+   "subdomains": [
+    {
+     "name": "Feminist Theory and Gender Studies",
+     "publishedRank": 135
+    }
+   ],
+   "themes": [],
+   "rank": 79,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": 0.03,
+     "band": 1,
+     "rank": 58
+    },
+    "industry": {
+     "value": 0.15,
+     "band": 0,
+     "rank": 77
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": 0.1,
+     "band": 0,
+     "rank": 70
+    },
+    "emergence": {
+     "value": 0.09,
+     "band": 0,
+     "rank": 79
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "political-and-social-dynamics-in-chile-and-latin-america",
+   "name": "Political and Social Dynamics in Chile and Latin America",
+   "level": "domain",
+   "definition": "Chilean and regional politics, social movements and constitutional change.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Political and Social Dynamics in Chile and Latin America"
+   ],
+   "subdomains": [
+    {
+     "name": "Political and Social Dynamics in Chile and Latin America",
+     "publishedRank": 132
+    }
+   ],
+   "themes": [],
+   "rank": 80,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": 0.02,
+     "band": 0,
+     "rank": 69
+    },
+    "industry": {
+     "value": 0.14,
+     "band": 0,
+     "rank": 79
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": 0.14,
+     "band": 1,
+     "rank": 61
+    },
+    "emergence": {
+     "value": 0.08,
+     "band": 0,
+     "rank": 80
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "social-issues-and-policies-in-latin-america",
+   "name": "Social Issues and Policies in Latin America",
+   "level": "domain",
+   "definition": "Poverty, inequality and social policy design across Latin America.",
+   "size": "S†",
+   "priority": false,
+   "scoreBasis": "domain-level score; band marked with dagger (indicatively derived, not from reports own market sizing)",
+   "sectors": [
+    "Social Sciences & Public Policy"
+   ],
+   "domains": [
+    "Social Issues and Policies in Latin America"
+   ],
+   "subdomains": [
+    {
+     "name": "Social Issues and Policies in Latin America",
+     "publishedRank": 136
+    }
+   ],
+   "themes": [],
+   "rank": 81,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": 0.02,
+     "band": 0,
+     "rank": 70
+    },
+    "industry": {
+     "value": 0.14,
+     "band": 0,
+     "rank": 80
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": 0.16,
+     "band": 1,
+     "rank": 57
+    },
+    "emergence": {
+     "value": 0.08,
+     "band": 0,
+     "rank": 81
+    }
+   },
+   "flags": {
+    "code": "000",
+    "research": false,
+    "capability": false,
+    "demand": false
+   },
+   "archetype": {
+    "name": "No current case",
+    "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+   }
+  },
+  {
+   "id": "agetech-aged-care-technology",
+   "name": "Agetech & aged-care technology",
+   "level": "wider",
+   "definition": "Technology and services for ageing in place and residential aged care: monitoring, care coordination and assistive devices. Buyers include aged-care providers, insurers and families, with the Commonwealth as the dominant funder.",
+   "size": null,
+   "priority": false,
+   "scoreBasis": "identified in report but falls outside the research-and-trade-based taxonomy; no size band assigned in source",
+   "sectors": [],
+   "domains": [],
+   "subdomains": [],
+   "themes": [],
+   "rank": null,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "industry": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "emergence": {
+     "value": null,
+     "band": null,
+     "rank": null
+    }
+   },
+   "flags": null,
+   "archetype": {
+    "name": "Not screened",
+    "text": "This row sits outside the 87-domain taxonomy, so the source never put it through the three-flag screen and no prescription follows from the numbers."
+   }
+  },
+  {
+   "id": "biosecurity-technology-services",
+   "name": "Biosecurity technology & services",
+   "level": "wider",
+   "definition": "Border and agricultural biosecurity: detection, surveillance, traceability and response services. End markets include agricultural exporters, biosecurity agencies and regional governments.",
+   "size": null,
+   "priority": false,
+   "scoreBasis": "identified in report but falls outside the research-and-trade-based taxonomy; no size band assigned in source",
+   "sectors": [],
+   "domains": [],
+   "subdomains": [],
+   "themes": [],
+   "rank": null,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "industry": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "emergence": {
+     "value": null,
+     "band": null,
+     "rank": null
+    }
+   },
+   "flags": null,
+   "archetype": {
+    "name": "Not screened",
+    "text": "This row sits outside the 87-domain taxonomy, so the source never put it through the three-flag screen and no prescription follows from the numbers."
+   }
+  },
+  {
+   "id": "carbon-capture-storage-and-geothermal",
+   "name": "Carbon capture & storage and geothermal",
+   "level": "wider",
+   "definition": "Carbon capture, transport and geological storage, plus geothermal energy development. Buyers include emissions-intensive industry, oil and gas operators repurposing reservoirs, and offset purchasers.",
+   "size": null,
+   "priority": false,
+   "scoreBasis": "identified in report but falls outside the research-and-trade-based taxonomy; no size band assigned in source",
+   "sectors": [],
+   "domains": [],
+   "subdomains": [],
+   "themes": [],
+   "rank": null,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "industry": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "emergence": {
+     "value": null,
+     "band": null,
+     "rank": null
+    }
+   },
+   "flags": null,
+   "archetype": {
+    "name": "Not screened",
+    "text": "This row sits outside the 87-domain taxonomy, so the source never put it through the three-flag screen and no prescription follows from the numbers."
+   }
+  },
+  {
+   "id": "critical-minerals-battery-recycling-urban-mining",
+   "name": "Critical-minerals & battery recycling / urban mining",
+   "level": "wider",
+   "definition": "Battery and e-waste recycling, black-mass processing and recovery of critical minerals from used product streams. End markets include cell manufacturers, refiners and producer responsibility schemes.",
+   "size": null,
+   "priority": false,
+   "scoreBasis": "identified in report but falls outside the research-and-trade-based taxonomy; no size band assigned in source",
+   "sectors": [],
+   "domains": [],
+   "subdomains": [],
+   "themes": [],
+   "rank": null,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "industry": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "emergence": {
+     "value": null,
+     "band": null,
+     "rank": null
+    }
+   },
+   "flags": null,
+   "archetype": {
+    "name": "Not screened",
+    "text": "This row sits outside the 87-domain taxonomy, so the source never put it through the three-flag screen and no prescription follows from the numbers."
+   }
+  },
+  {
+   "id": "data-centres-sovereign-compute",
+   "name": "Data centres & sovereign compute",
+   "level": "wider",
+   "definition": "Data centre capacity, sovereign cloud and compute for AI workloads, including the power and cooling supply chain. Buyers include government, regulated industries and AI developers with data-residency requirements.",
+   "size": null,
+   "priority": false,
+   "scoreBasis": "identified in report but falls outside the research-and-trade-based taxonomy; no size band assigned in source",
+   "sectors": [],
+   "domains": [],
+   "subdomains": [],
+   "themes": [],
+   "rank": null,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "industry": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "emergence": {
+     "value": null,
+     "band": null,
+     "rank": null
+    }
+   },
+   "flags": null,
+   "archetype": {
+    "name": "Not screened",
+    "text": "This row sits outside the 87-domain taxonomy, so the source never put it through the three-flag screen and no prescription follows from the numbers."
+   }
+  },
+  {
+   "id": "mining-equipment-technology-specialised-machinery",
+   "name": "Mining equipment, technology & specialised machinery",
+   "level": "wider",
+   "definition": "Mining equipment, technology and services: automation, processing plant and specialised machinery. End markets include domestic and overseas mine operators and their contractors.",
+   "size": null,
+   "priority": false,
+   "scoreBasis": "identified in report but falls outside the research-and-trade-based taxonomy; no size band assigned in source",
+   "sectors": [],
+   "domains": [],
+   "subdomains": [],
+   "themes": [],
+   "rank": null,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "industry": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "emergence": {
+     "value": null,
+     "band": null,
+     "rank": null
+    }
+   },
+   "flags": null,
+   "archetype": {
+    "name": "Not screened",
+    "text": "This row sits outside the 87-domain taxonomy, so the source never put it through the three-flag screen and no prescription follows from the numbers."
+   }
+  },
+  {
+   "id": "regtech",
+   "name": "RegTech",
+   "level": "wider",
+   "definition": "Regulatory technology: compliance automation, reporting, monitoring and financial crime detection. Buyers include banks and insurers, regulated corporates and regulators themselves.",
+   "size": null,
+   "priority": false,
+   "scoreBasis": "identified in report but falls outside the research-and-trade-based taxonomy; no size band assigned in source",
+   "sectors": [],
+   "domains": [],
+   "subdomains": [],
+   "themes": [],
+   "rank": null,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "industry": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "emergence": {
+     "value": null,
+     "band": null,
+     "rank": null
+    }
+   },
+   "flags": null,
+   "archetype": {
+    "name": "Not screened",
+    "text": "This row sits outside the 87-domain taxonomy, so the source never put it through the three-flag screen and no prescription follows from the numbers."
+   }
+  },
+  {
+   "id": "scientific-instruments-advanced-nano-materials",
+   "name": "Scientific instruments & advanced/nano-materials",
+   "level": "wider",
+   "definition": "Scientific instrumentation and advanced and nanostructured materials production. Buyers include research institutions, semiconductor and photonics manufacturers, and industrial process operators.",
+   "size": null,
+   "priority": false,
+   "scoreBasis": "identified in report but falls outside the research-and-trade-based taxonomy; no size band assigned in source",
+   "sectors": [],
+   "domains": [],
+   "subdomains": [],
+   "themes": [],
+   "rank": null,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "industry": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "emergence": {
+     "value": null,
+     "band": null,
+     "rank": null
+    }
+   },
+   "flags": null,
+   "archetype": {
+    "name": "Not screened",
+    "text": "This row sits outside the 87-domain taxonomy, so the source never put it through the three-flag screen and no prescription follows from the numbers."
+   }
+  },
+  {
+   "id": "screen-creative-tech-video-games",
+   "name": "Screen, creative-tech & video games",
+   "level": "wider",
+   "definition": "Screen production, post and visual effects, games development and the creative technology around them. End markets include global studios and publishers, streaming platforms and advertisers.",
+   "size": null,
+   "priority": false,
+   "scoreBasis": "identified in report but falls outside the research-and-trade-based taxonomy; no size band assigned in source",
+   "sectors": [],
+   "domains": [],
+   "subdomains": [],
+   "themes": [],
+   "rank": null,
+   "scores": {
+    "complexity": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "research": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "industry": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "invention": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "demand": {
+     "value": null,
+     "band": null,
+     "rank": null
+    },
+    "emergence": {
+     "value": null,
+     "band": null,
+     "rank": null
+    }
+   },
+   "flags": null,
+   "archetype": {
+    "name": "Not screened",
+    "text": "This row sits outside the 87-domain taxonomy, so the source never put it through the three-flag screen and no prescription follows from the numbers."
+   }
+  }
+ ],
+ "pillars": [
+  {
+   "key": "complexity",
+   "label": "Competitiveness",
+   "help": "Economic complexity: how sophisticated and hard-to-replicate the productive capability behind this sector is. High complexity is associated with durable comparative advantage."
+  },
+  {
+   "key": "research",
+   "label": "Research foundations",
+   "help": "Bibliometric emergence: how fast and how strongly Australian research output here is growing relative to world activity."
+  },
+  {
+   "key": "industry",
+   "label": "Industrial alignment",
+   "help": "Industrial strength: how well existing Australian industry structure matches what this sector would need in order to scale."
+  },
+  {
+   "key": "invention",
+   "label": "Commercial translation",
+   "help": "Inventive capability: the rate at which research here converts into patents and other protectable IP with Australian involvement."
+  }
+ ],
+ "demand": {
+  "key": "demand",
+  "label": "Global demand horizon",
+  "help": "The strength and direction of international demand signals for what this sector produces."
+ },
+ "emergence": {
+  "key": "emergence",
+  "label": "Sector emergence score",
+  "help": "The mean of the four supply-side pillars, computed by this site. The source publishes no composite at this level, so this score and the ranking it drives are this site's own arithmetic, not the report's."
+ },
+ "bands": [
+  "Very weak",
+  "Weak",
+  "Moderate",
+  "Strong",
+  "Very strong"
+ ],
+ "cuts": {
+  "complexity": [
+   0.35,
+   0.432,
+   0.582,
+   0.83
+  ],
+  "research": [
+   0.02,
+   0.06,
+   0.14,
+   0.23
+  ],
+  "industry": [
+   0.22,
+   0.33,
+   0.46,
+   0.72
+  ],
+  "invention": [
+   0.098,
+   0.27,
+   0.38,
+   0.652
+  ],
+  "demand": [
+   0.12,
+   0.19,
+   0.3,
+   0.42
+  ],
+  "emergence": [
+   0.198,
+   0.257,
+   0.39,
+   0.54
+  ]
+ },
+ "counts": {
+  "complexity": 72,
+  "research": 81,
+  "industry": 81,
+  "invention": 70,
+  "demand": 81,
+  "emergence": 81
+ },
+ "levels": [
+  {
+   "key": "opportunity",
+   "label": "Opportunity",
+   "help": "Groups two or more domains. Pillar scores are the maximum across the grouped domains.",
+   "count": 19
+  },
+  {
+   "key": "domain",
+   "label": "Domain",
+   "help": "One of the 87 domains, scored on its own.",
+   "count": 62
+  },
+  {
+   "key": "wider",
+   "label": "Wider set",
+   "help": "Named by the source as a growth area but left outside the 87-domain taxonomy, so it carries no pillar scores.",
+   "count": 9
+  }
+ ],
+ "sectors": [
+  "Agriculture & Food",
+  "Arts, Humanities & Culture",
+  "Biotechnology & Life Sciences",
+  "Business, Economics & Finance",
+  "Chemistry & Chemical Engineering",
+  "Energy & Environment",
+  "Engineering & Infrastructure",
+  "Health & Medical Technology",
+  "ICT & Digital Technology",
+  "Mathematics & Decision Sciences",
+  "Mining & Earth Resources",
+  "Physics, Photonics & Instruments",
+  "Social Sciences & Public Policy"
+ ],
+ "domains": [
+  {
+   "name": "Acute Ischemic Stroke Management",
+   "sector": "Health & Medical Technology"
+  },
+  {
+   "name": "Advanced MIMO Systems Optimization",
+   "sector": "Engineering & Infrastructure"
+  },
+  {
+   "name": "Advanced Radiotherapy Techniques",
+   "sector": "Health & Medical Technology"
+  },
+  {
+   "name": "Advancements in Battery Materials",
+   "sector": "Engineering & Infrastructure"
+  },
+  {
+   "name": "African Sexualities and LGBTQ+ Issues",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Aging, Elder Care, and Social Issues",
+   "sector": "Health & Medical Technology"
+  },
+  {
+   "name": "Agricultural and Environmental Management",
+   "sector": "Agriculture & Food"
+  },
+  {
+   "name": "Aluminum Alloys Composites Properties",
+   "sector": "Engineering & Infrastructure"
+  },
+  {
+   "name": "Arctic and Russian Policy Studies",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Art, Technology, and Culture",
+   "sector": "Arts, Humanities & Culture"
+  },
+  {
+   "name": "Asian Studies and History",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Australian History and Society",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Balkans: History, Politics, Society",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Biofield Effects and Biophysics",
+   "sector": "Health & Medical Technology"
+  },
+  {
+   "name": "Chemical Safety and Risk Management",
+   "sector": "Chemistry & Chemical Engineering"
+  },
+  {
+   "name": "Chemical Synthesis and Analysis",
+   "sector": "Chemistry & Chemical Engineering"
+  },
+  {
+   "name": "Child and Adolescent Psychosocial and Emotional Development",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Cinema and Media Studies",
+   "sector": "Arts, Humanities & Culture"
+  },
+  {
+   "name": "Comparative constitutional jurisprudence studies",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Coral and Marine Ecosystems Studies",
+   "sector": "Energy & Environment"
+  },
+  {
+   "name": "Corporate Finance and Governance",
+   "sector": "Business, Economics & Finance"
+  },
+  {
+   "name": "Crime, Illicit Activities, and Governance",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Digital Marketing and Social Media",
+   "sector": "Business, Economics & Finance"
+  },
+  {
+   "name": "Disaster Management and Resilience",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "E-commerce and Technology Innovations",
+   "sector": "ICT & Digital Technology"
+  },
+  {
+   "name": "EEG and Brain-Computer Interfaces",
+   "sector": "ICT & Digital Technology"
+  },
+  {
+   "name": "Education Systems and Policy",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Elite Sociology and Global Capitalism",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Ethics and Social Impacts of AI",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Ethics and bioethics in healthcare",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "European history and politics",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Feminist Theory and Gender Studies",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Financial Crisis of the 21st Century",
+   "sector": "Business, Economics & Finance"
+  },
+  {
+   "name": "Fluid Dynamics and Turbulent Flows",
+   "sector": "Engineering & Infrastructure"
+  },
+  {
+   "name": "Gender Politics and Representation",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Genetic and phenotypic traits in livestock",
+   "sector": "Agriculture & Food"
+  },
+  {
+   "name": "Geography and Education Methods",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Geological and Geochemical Analysis",
+   "sector": "Mining & Earth Resources"
+  },
+  {
+   "name": "Geology and Paleoclimatology Research",
+   "sector": "Energy & Environment"
+  },
+  {
+   "name": "HIV/AIDS Impact and Responses",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Health Systems, Economic Evaluations, Quality of Life",
+   "sector": "Health & Medical Technology"
+  },
+  {
+   "name": "High-pressure geophysics and materials",
+   "sector": "Engineering & Infrastructure"
+  },
+  {
+   "name": "Higher Education and Sustainability",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Historical Education Studies Worldwide",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Historical Psychiatry and Medical Practices",
+   "sector": "Arts, Humanities & Culture"
+  },
+  {
+   "name": "Historical Studies and Socio-cultural Analysis",
+   "sector": "Arts, Humanities & Culture"
+  },
+  {
+   "name": "Hydrocarbon exploration and reservoir analysis",
+   "sector": "Engineering & Infrastructure"
+  },
+  {
+   "name": "Immune Cell Function and Interaction",
+   "sector": "Biotechnology & Life Sciences"
+  },
+  {
+   "name": "Indigenous Health, Education, and Rights",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "IoT and Edge/Fog Computing",
+   "sector": "ICT & Digital Technology"
+  },
+  {
+   "name": "Islamic Studies and History",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Italian Fascism and Post-war Society",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Legal principles and applications",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Maritime Ports and Logistics",
+   "sector": "Engineering & Infrastructure"
+  },
+  {
+   "name": "Martial Arts: Techniques, Psychology, and Education",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Meat and Animal Product Quality",
+   "sector": "Agriculture & Food"
+  },
+  {
+   "name": "Microgrid Control and Optimization",
+   "sector": "Engineering & Infrastructure"
+  },
+  {
+   "name": "Migration and Labor Dynamics",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Mitochondrial Function and Pathology",
+   "sector": "Biotechnology & Life Sciences"
+  },
+  {
+   "name": "Mosquito-borne diseases and control",
+   "sector": "Health & Medical Technology"
+  },
+  {
+   "name": "Neuroscience and Neuropharmacology Research",
+   "sector": "Health & Medical Technology"
+  },
+  {
+   "name": "Obesity, Physical Activity, Diet",
+   "sector": "Health & Medical Technology"
+  },
+  {
+   "name": "Occupational Health and Safety in Workplaces",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Oil and Gas Production Techniques",
+   "sector": "Engineering & Infrastructure"
+  },
+  {
+   "name": "Plant Pathogens and Fungal Diseases",
+   "sector": "Agriculture & Food"
+  },
+  {
+   "name": "Plant and soil sciences",
+   "sector": "Agriculture & Food"
+  },
+  {
+   "name": "Political and Social Dynamics in Chile and Latin America",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Politics and Society in Latin America",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "RNA and protein synthesis mechanisms",
+   "sector": "Biotechnology & Life Sciences"
+  },
+  {
+   "name": "Race, Genetics, and Society",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Religion, Society, and Development",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Reproductive Biology and Fertility",
+   "sector": "Biotechnology & Life Sciences"
+  },
+  {
+   "name": "Retinal Diseases and Treatments",
+   "sector": "Health & Medical Technology"
+  },
+  {
+   "name": "Schizophrenia research and treatment",
+   "sector": "Health & Medical Technology"
+  },
+  {
+   "name": "Science, Research, and Medicine",
+   "sector": "Health & Medical Technology"
+  },
+  {
+   "name": "Service-Oriented Architecture and Web Services",
+   "sector": "ICT & Digital Technology"
+  },
+  {
+   "name": "Social Issues and Policies in Latin America",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Social Media and Politics",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Social Representations and Identity",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Social and Media Discourse, Contested Identities, and Turkish and Post-Ottoman Studies",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Sports Performance and Training",
+   "sector": "Health & Medical Technology"
+  },
+  {
+   "name": "Stellar, planetary, and galactic studies",
+   "sector": "Physics, Photonics & Instruments"
+  },
+  {
+   "name": "Stochastic processes and financial applications",
+   "sector": "Mathematics & Decision Sciences"
+  },
+  {
+   "name": "Topic Modeling",
+   "sector": "ICT & Digital Technology"
+  },
+  {
+   "name": "Transportation Planning and Optimization",
+   "sector": "Engineering & Infrastructure"
+  },
+  {
+   "name": "Urban Green Space and Health",
+   "sector": "Social Sciences & Public Policy"
+  },
+  {
+   "name": "Urban Transport and Accessibility",
+   "sector": "Social Sciences & Public Policy"
+  }
+ ],
+ "subdomains": [
+  {
+   "name": "Neonatal Respiratory Health Research",
+   "domain": "Obesity, Physical Activity, Diet",
+   "publishedRank": 1
+  },
+  {
+   "name": "Obesity, Physical Activity, Diet",
+   "domain": "Obesity, Physical Activity, Diet",
+   "publishedRank": 2
+  },
+  {
+   "name": "Health Systems, Economic Evaluations, Quality of Life",
+   "domain": "Health Systems, Economic Evaluations, Quality of Life",
+   "publishedRank": 3
+  },
+  {
+   "name": "Dental Health and Care Utilization",
+   "domain": "Retinal Diseases and Treatments",
+   "publishedRank": 4
+  },
+  {
+   "name": "Indigenous Health, Education, and Rights",
+   "domain": "Indigenous Health, Education, and Rights",
+   "publishedRank": 5
+  },
+  {
+   "name": "IoT and Edge/Fog Computing",
+   "domain": "IoT and Edge/Fog Computing",
+   "publishedRank": 6
+  },
+  {
+   "name": "Meat and Animal Product Quality",
+   "domain": "Meat and Animal Product Quality",
+   "publishedRank": 7
+  },
+  {
+   "name": "Gut microbiota and health",
+   "domain": "Mosquito-borne diseases and control",
+   "publishedRank": 8
+  },
+  {
+   "name": "Coral and Marine Ecosystems Studies",
+   "domain": "Coral and Marine Ecosystems Studies",
+   "publishedRank": 9
+  },
+  {
+   "name": "Acute Ischemic Stroke Management",
+   "domain": "Acute Ischemic Stroke Management",
+   "publishedRank": 10
+  },
+  {
+   "name": "Quantum Mechanics and Applications",
+   "domain": "Stochastic processes and financial applications",
+   "publishedRank": 11
+  },
+  {
+   "name": "Education Systems and Policy",
+   "domain": "Education Systems and Policy",
+   "publishedRank": 12
+  },
+  {
+   "name": "Magnesium in Health and Disease",
+   "domain": "Neuroscience and Neuropharmacology Research",
+   "publishedRank": 13
+  },
+  {
+   "name": "Disaster Management and Resilience",
+   "domain": "Disaster Management and Resilience",
+   "publishedRank": 14
+  },
+  {
+   "name": "Anomaly Detection Techniques and Applications",
+   "domain": "EEG and Brain-Computer Interfaces",
+   "publishedRank": 15
+  },
+  {
+   "name": "EEG and Brain-Computer Interfaces",
+   "domain": "EEG and Brain-Computer Interfaces",
+   "publishedRank": 16
+  },
+  {
+   "name": "Liver Disease Diagnosis and Treatment",
+   "domain": "Neuroscience and Neuropharmacology Research",
+   "publishedRank": 17
+  },
+  {
+   "name": "Geology and Paleoclimatology Research",
+   "domain": "Geology and Paleoclimatology Research",
+   "publishedRank": 18
+  },
+  {
+   "name": "Plant Water Relations and Carbon Dynamics",
+   "domain": "Geology and Paleoclimatology Research",
+   "publishedRank": 19
+  },
+  {
+   "name": "Advancements in Battery Materials",
+   "domain": "Advancements in Battery Materials",
+   "publishedRank": 20
+  },
+  {
+   "name": "Microgrid Control and Optimization",
+   "domain": "Microgrid Control and Optimization",
+   "publishedRank": 21
+  },
+  {
+   "name": "Topic Modeling",
+   "domain": "Topic Modeling",
+   "publishedRank": 22
+  },
+  {
+   "name": "Food Science and Nutritional Studies",
+   "domain": "Meat and Animal Product Quality",
+   "publishedRank": 23
+  },
+  {
+   "name": "Schizophrenia research and treatment",
+   "domain": "Schizophrenia research and treatment",
+   "publishedRank": 24
+  },
+  {
+   "name": "Online and Blended Learning",
+   "domain": "Education Systems and Policy",
+   "publishedRank": 25
+  },
+  {
+   "name": "Dementia and Cognitive Impairment Research",
+   "domain": "Obesity, Physical Activity, Diet",
+   "publishedRank": 26
+  },
+  {
+   "name": "Photonic and Optical Devices",
+   "domain": "High-pressure geophysics and materials",
+   "publishedRank": 27
+  },
+  {
+   "name": "Microbial Community Ecology and Physiology",
+   "domain": "Geology and Paleoclimatology Research",
+   "publishedRank": 28
+  },
+  {
+   "name": "Traumatic Brain Injury and Neurovascular Disturbances",
+   "domain": "Retinal Diseases and Treatments",
+   "publishedRank": 29
+  },
+  {
+   "name": "High-pressure geophysics and materials",
+   "domain": "High-pressure geophysics and materials",
+   "publishedRank": 30
+  },
+  {
+   "name": "Service-Oriented Architecture and Web Services",
+   "domain": "Service-Oriented Architecture and Web Services",
+   "publishedRank": 31
+  },
+  {
+   "name": "Urban Green Space and Health",
+   "domain": "Urban Green Space and Health",
+   "publishedRank": 32
+  },
+  {
+   "name": "Inflammatory Bowel Disease",
+   "domain": "Advanced Radiotherapy Techniques",
+   "publishedRank": 33
+  },
+  {
+   "name": "Neuroscience and Neuropharmacology Research",
+   "domain": "Neuroscience and Neuropharmacology Research",
+   "publishedRank": 34
+  },
+  {
+   "name": "Educational Innovations and Challenges",
+   "domain": "Education Systems and Policy",
+   "publishedRank": 35
+  },
+  {
+   "name": "Science, Research, and Medicine",
+   "domain": "Science, Research, and Medicine",
+   "publishedRank": 36
+  },
+  {
+   "name": "Perovskite Materials and Applications",
+   "domain": "High-pressure geophysics and materials",
+   "publishedRank": 37
+  },
+  {
+   "name": "Sports Performance and Training",
+   "domain": "Sports Performance and Training",
+   "publishedRank": 38
+  },
+  {
+   "name": "Reproductive Biology and Fertility",
+   "domain": "Reproductive Biology and Fertility",
+   "publishedRank": 39
+  },
+  {
+   "name": "Cystic Fibrosis Research Advances",
+   "domain": "Mosquito-borne diseases and control",
+   "publishedRank": 40
+  },
+  {
+   "name": "Vitamin D Research Studies",
+   "domain": "Obesity, Physical Activity, Diet",
+   "publishedRank": 41
+  },
+  {
+   "name": "Mosquito-borne diseases and control",
+   "domain": "Mosquito-borne diseases and control",
+   "publishedRank": 42
+  },
+  {
+   "name": "HIV/AIDS Impact and Responses",
+   "domain": "HIV/AIDS Impact and Responses",
+   "publishedRank": 43
+  },
+  {
+   "name": "Advanced Image and Video Retrieval Techniques",
+   "domain": "EEG and Brain-Computer Interfaces",
+   "publishedRank": 44
+  },
+  {
+   "name": "Prostate Cancer Treatment and Research",
+   "domain": "Advanced Radiotherapy Techniques",
+   "publishedRank": 45
+  },
+  {
+   "name": "RNA and protein synthesis mechanisms",
+   "domain": "RNA and protein synthesis mechanisms",
+   "publishedRank": 46
+  },
+  {
+   "name": "Educational Challenges and Innovations",
+   "domain": "Education Systems and Policy",
+   "publishedRank": 47
+  },
+  {
+   "name": "Multilingual Education and Policy",
+   "domain": "Education Systems and Policy",
+   "publishedRank": 48
+  },
+  {
+   "name": "Teacher Professional Development and Motivation",
+   "domain": "Education Systems and Policy",
+   "publishedRank": 49
+  },
+  {
+   "name": "Social and Media Discourse, Contested Identities, and Turkish and Post-Ottoman Studies",
+   "domain": "Social and Media Discourse, Contested Identities, and Turkish and Post-Ottoman Studies",
+   "publishedRank": 50
+  },
+  {
+   "name": "Tuberculosis Research and Epidemiology",
+   "domain": "Mosquito-borne diseases and control",
+   "publishedRank": 51
+  },
+  {
+   "name": "Stellar, planetary, and galactic studies",
+   "domain": "Stellar, planetary, and galactic studies",
+   "publishedRank": 52
+  },
+  {
+   "name": "Structural Behavior of Reinforced Concrete",
+   "domain": "Hydrocarbon exploration and reservoir analysis",
+   "publishedRank": 53
+  },
+  {
+   "name": "Martial Arts: Techniques, Psychology, and Education",
+   "domain": "Martial Arts: Techniques, Psychology, and Education",
+   "publishedRank": 54
+  },
+  {
+   "name": "Corporate Finance and Governance",
+   "domain": "Corporate Finance and Governance",
+   "publishedRank": 55
+  },
+  {
+   "name": "Mitochondrial Function and Pathology",
+   "domain": "Mitochondrial Function and Pathology",
+   "publishedRank": 56
+  },
+  {
+   "name": "Essential Oils and Antimicrobial Activity",
+   "domain": "Meat and Animal Product Quality",
+   "publishedRank": 57
+  },
+  {
+   "name": "HIV/AIDS Research and Interventions",
+   "domain": "Mosquito-borne diseases and control",
+   "publishedRank": 58
+  },
+  {
+   "name": "Extraction and Separation Processes",
+   "domain": "Advancements in Battery Materials",
+   "publishedRank": 59
+  },
+  {
+   "name": "Migration and Labor Dynamics",
+   "domain": "Migration and Labor Dynamics",
+   "publishedRank": 60
+  },
+  {
+   "name": "Occupational Health and Safety Research",
+   "domain": "Digital Marketing and Social Media",
+   "publishedRank": 61
+  },
+  {
+   "name": "Occupational Health and Safety in Workplaces",
+   "domain": "Occupational Health and Safety in Workplaces",
+   "publishedRank": 62
+  },
+  {
+   "name": "Higher Education and Sustainability",
+   "domain": "Higher Education and Sustainability",
+   "publishedRank": 63
+  },
+  {
+   "name": "Advanced MIMO Systems Optimization",
+   "domain": "Advanced MIMO Systems Optimization",
+   "publishedRank": 64
+  },
+  {
+   "name": "Insect and Arachnid Ecology and Behavior",
+   "domain": "Coral and Marine Ecosystems Studies",
+   "publishedRank": 65
+  },
+  {
+   "name": "Stability and Control of Uncertain Systems",
+   "domain": "Transportation Planning and Optimization",
+   "publishedRank": 66
+  },
+  {
+   "name": "Hormonal Regulation and Hypertension",
+   "domain": "Neuroscience and Neuropharmacology Research",
+   "publishedRank": 67
+  },
+  {
+   "name": "CAR-T cell therapy research",
+   "domain": "Immune Cell Function and Interaction",
+   "publishedRank": 68
+  },
+  {
+   "name": "Aging, Elder Care, and Social Issues",
+   "domain": "Aging, Elder Care, and Social Issues",
+   "publishedRank": 69
+  },
+  {
+   "name": "Cutaneous Melanoma Detection and Management",
+   "domain": "Retinal Diseases and Treatments",
+   "publishedRank": 70
+  },
+  {
+   "name": "Community and Sustainable Development",
+   "domain": "Digital Marketing and Social Media",
+   "publishedRank": 71
+  },
+  {
+   "name": "Retinal Diseases and Treatments",
+   "domain": "Retinal Diseases and Treatments",
+   "publishedRank": 72
+  },
+  {
+   "name": "Agricultural and Environmental Management",
+   "domain": "Agricultural and Environmental Management",
+   "publishedRank": 73
+  },
+  {
+   "name": "Plant Pathogens and Fungal Diseases",
+   "domain": "Plant Pathogens and Fungal Diseases",
+   "publishedRank": 74
+  },
+  {
+   "name": "Biofield Effects and Biophysics",
+   "domain": "Biofield Effects and Biophysics",
+   "publishedRank": 75
+  },
+  {
+   "name": "Advanced Radiotherapy Techniques",
+   "domain": "Advanced Radiotherapy Techniques",
+   "publishedRank": 76
+  },
+  {
+   "name": "Advanced Chemical Physics Studies",
+   "domain": "High-pressure geophysics and materials",
+   "publishedRank": 77
+  },
+  {
+   "name": "Human-Automation Interaction and Safety",
+   "domain": "Transportation Planning and Optimization",
+   "publishedRank": 78
+  },
+  {
+   "name": "Cervical Cancer and HPV Research",
+   "domain": "Advanced Radiotherapy Techniques",
+   "publishedRank": 79
+  },
+  {
+   "name": "Politics and Society in Latin America",
+   "domain": "Politics and Society in Latin America",
+   "publishedRank": 80
+  },
+  {
+   "name": "Plant and soil sciences",
+   "domain": "Plant and soil sciences",
+   "publishedRank": 81
+  },
+  {
+   "name": "Urban Transport and Accessibility",
+   "domain": "Urban Transport and Accessibility",
+   "publishedRank": 82
+  },
+  {
+   "name": "Modeling, Simulation, and Optimization",
+   "domain": "Transportation Planning and Optimization",
+   "publishedRank": 83
+  },
+  {
+   "name": "Ethics and Social Impacts of AI",
+   "domain": "Ethics and Social Impacts of AI",
+   "publishedRank": 84
+  },
+  {
+   "name": "Immune Cell Function and Interaction",
+   "domain": "Immune Cell Function and Interaction",
+   "publishedRank": 85
+  },
+  {
+   "name": "Social Representations and Identity",
+   "domain": "Social Representations and Identity",
+   "publishedRank": 86
+  },
+  {
+   "name": "Hydrocarbon exploration and reservoir analysis",
+   "domain": "Hydrocarbon exploration and reservoir analysis",
+   "publishedRank": 87
+  },
+  {
+   "name": "Cancer Immunotherapy and Biomarkers",
+   "domain": "Immune Cell Function and Interaction",
+   "publishedRank": 88
+  },
+  {
+   "name": "Education Practices and Evaluation",
+   "domain": "Education Systems and Policy",
+   "publishedRank": 89
+  },
+  {
+   "name": "Maritime Ports and Logistics",
+   "domain": "Maritime Ports and Logistics",
+   "publishedRank": 90
+  },
+  {
+   "name": "E-commerce and Technology Innovations",
+   "domain": "E-commerce and Technology Innovations",
+   "publishedRank": 91
+  },
+  {
+   "name": "Market Dynamics and Volatility",
+   "domain": "Corporate Finance and Governance",
+   "publishedRank": 92
+  },
+  {
+   "name": "Analytic Number Theory Research",
+   "domain": "Stochastic processes and financial applications",
+   "publishedRank": 93
+  },
+  {
+   "name": "Nonlinear Dynamics and Pattern Formation",
+   "domain": "Stochastic processes and financial applications",
+   "publishedRank": 94
+  },
+  {
+   "name": "Balkans: History, Politics, Society",
+   "domain": "Balkans: History, Politics, Society",
+   "publishedRank": 95
+  },
+  {
+   "name": "Chemical Synthesis and Analysis",
+   "domain": "Chemical Synthesis and Analysis",
+   "publishedRank": 96
+  },
+  {
+   "name": "Digital Marketing and Social Media",
+   "domain": "Digital Marketing and Social Media",
+   "publishedRank": 97
+  },
+  {
+   "name": "Job Satisfaction and Organizational Behavior",
+   "domain": "Digital Marketing and Social Media",
+   "publishedRank": 98
+  },
+  {
+   "name": "Structural Health Monitoring Techniques",
+   "domain": "Hydrocarbon exploration and reservoir analysis",
+   "publishedRank": 99
+  },
+  {
+   "name": "Genetic and phenotypic traits in livestock",
+   "domain": "Genetic and phenotypic traits in livestock",
+   "publishedRank": 100
+  },
+  {
+   "name": "Material Dynamics and Properties",
+   "domain": "Advancements in Battery Materials",
+   "publishedRank": 101
+  },
+  {
+   "name": "Social and Educational Sciences",
+   "domain": "Australian History and Society",
+   "publishedRank": 102
+  },
+  {
+   "name": "Chemical Safety and Risk Management",
+   "domain": "Chemical Safety and Risk Management",
+   "publishedRank": 103
+  },
+  {
+   "name": "Fluid Dynamics and Turbulent Flows",
+   "domain": "Fluid Dynamics and Turbulent Flows",
+   "publishedRank": 104
+  },
+  {
+   "name": "Advanced Sensor and Energy Harvesting Materials",
+   "domain": "Advancements in Battery Materials",
+   "publishedRank": 105
+  },
+  {
+   "name": "Australian History and Society",
+   "domain": "Australian History and Society",
+   "publishedRank": 106
+  },
+  {
+   "name": "Transportation Planning and Optimization",
+   "domain": "Transportation Planning and Optimization",
+   "publishedRank": 107
+  },
+  {
+   "name": "Pleistocene-Era Hominins and Archaeology",
+   "domain": "Australian History and Society",
+   "publishedRank": 108
+  },
+  {
+   "name": "Ecology and Vegetation Dynamics Studies",
+   "domain": "Coral and Marine Ecosystems Studies",
+   "publishedRank": 109
+  },
+  {
+   "name": "Social Media and Politics",
+   "domain": "Social Media and Politics",
+   "publishedRank": 110
+  },
+  {
+   "name": "Reformation and Early Modern Christianity",
+   "domain": "Australian History and Society",
+   "publishedRank": 111
+  },
+  {
+   "name": "Oil and Gas Production Techniques",
+   "domain": "Oil and Gas Production Techniques",
+   "publishedRank": 112
+  },
+  {
+   "name": "Historical Education Studies Worldwide",
+   "domain": "Historical Education Studies Worldwide",
+   "publishedRank": 113
+  },
+  {
+   "name": "Art, Technology, and Culture",
+   "domain": "Art, Technology, and Culture",
+   "publishedRank": 114
+  },
+  {
+   "name": "Cinema and Media Studies",
+   "domain": "Cinema and Media Studies",
+   "publishedRank": 115
+  },
+  {
+   "name": "Race, Genetics, and Society",
+   "domain": "Race, Genetics, and Society",
+   "publishedRank": 116
+  },
+  {
+   "name": "Plant Ecology and Soil Science",
+   "domain": "Geology and Paleoclimatology Research",
+   "publishedRank": 117
+  },
+  {
+   "name": "Legal principles and applications",
+   "domain": "Legal principles and applications",
+   "publishedRank": 118
+  },
+  {
+   "name": "Gender Politics and Representation",
+   "domain": "Gender Politics and Representation",
+   "publishedRank": 119
+  },
+  {
+   "name": "Comparative constitutional jurisprudence studies",
+   "domain": "Comparative constitutional jurisprudence studies",
+   "publishedRank": 120
+  },
+  {
+   "name": "Membrane Separation Technologies",
+   "domain": "Advancements in Battery Materials",
+   "publishedRank": 121
+  },
+  {
+   "name": "European history and politics",
+   "domain": "European history and politics",
+   "publishedRank": 122
+  },
+  {
+   "name": "Crime, Illicit Activities, and Governance",
+   "domain": "Crime, Illicit Activities, and Governance",
+   "publishedRank": 123
+  },
+  {
+   "name": "Asian Studies and History",
+   "domain": "Asian Studies and History",
+   "publishedRank": 124
+  },
+  {
+   "name": "Islamic Studies and History",
+   "domain": "Islamic Studies and History",
+   "publishedRank": 125
+  },
+  {
+   "name": "Arctic and Russian Policy Studies",
+   "domain": "Arctic and Russian Policy Studies",
+   "publishedRank": 126
+  },
+  {
+   "name": "Sociopolitical Dynamics in Nepal",
+   "domain": "Corporate Finance and Governance",
+   "publishedRank": 127
+  },
+  {
+   "name": "Historical Psychiatry and Medical Practices",
+   "domain": "Historical Psychiatry and Medical Practices",
+   "publishedRank": 128
+  },
+  {
+   "name": "African Sexualities and LGBTQ+ Issues",
+   "domain": "African Sexualities and LGBTQ+ Issues",
+   "publishedRank": 129
+  },
+  {
+   "name": "Historical Studies and Socio-cultural Analysis",
+   "domain": "Historical Studies and Socio-cultural Analysis",
+   "publishedRank": 130
+  },
+  {
+   "name": "Latin American history and culture",
+   "domain": "Australian History and Society",
+   "publishedRank": 131
+  },
+  {
+   "name": "Political and Social Dynamics in Chile and Latin America",
+   "domain": "Political and Social Dynamics in Chile and Latin America",
+   "publishedRank": 132
+  },
+  {
+   "name": "Italian Fascism and Post-war Society",
+   "domain": "Italian Fascism and Post-war Society",
+   "publishedRank": 133
+  },
+  {
+   "name": "Stochastic processes and financial applications",
+   "domain": "Stochastic processes and financial applications",
+   "publishedRank": 134
+  },
+  {
+   "name": "Feminist Theory and Gender Studies",
+   "domain": "Feminist Theory and Gender Studies",
+   "publishedRank": 135
+  },
+  {
+   "name": "Social Issues and Policies in Latin America",
+   "domain": "Social Issues and Policies in Latin America",
+   "publishedRank": 136
+  },
+  {
+   "name": "Ethics and bioethics in healthcare",
+   "domain": "Ethics and bioethics in healthcare",
+   "publishedRank": 137
+  },
+  {
+   "name": "Religion, Society, and Development",
+   "domain": "Religion, Society, and Development",
+   "publishedRank": 138
+  },
+  {
+   "name": "Elite Sociology and Global Capitalism",
+   "domain": "Elite Sociology and Global Capitalism",
+   "publishedRank": 139
+  },
+  {
+   "name": "Aluminum Alloys Composites Properties",
+   "domain": "Aluminum Alloys Composites Properties",
+   "publishedRank": 140
+  },
+  {
+   "name": "Medicinal Plant Research",
+   "domain": "Meat and Animal Product Quality",
+   "publishedRank": 141
+  },
+  {
+   "name": "Child and Adolescent Psychosocial and Emotional Development",
+   "domain": "Child and Adolescent Psychosocial and Emotional Development",
+   "publishedRank": 142
+  },
+  {
+   "name": "Geological and Geochemical Analysis",
+   "domain": "Geological and Geochemical Analysis",
+   "publishedRank": 143
+  },
+  {
+   "name": "Financial Crisis of the 21st Century",
+   "domain": "Financial Crisis of the 21st Century",
+   "publishedRank": 144
+  },
+  {
+   "name": "Global Financial Regulation and Crises",
+   "domain": "Corporate Finance and Governance",
+   "publishedRank": 145
+  },
+  {
+   "name": "Geography and Education Methods",
+   "domain": "Geography and Education Methods",
+   "publishedRank": 146
+  }
+ ],
+ "themes": [
+  "Ageing & chronic disease",
+  "Agrifood & protein",
+  "Artificial intelligence & machine learning",
+  "Biosecurity & vector control",
+  "Biotechnology & therapeutics",
+  "Clean energy & grid",
+  "Climate adaptation & resilience",
+  "Creative & cultural industries",
+  "Critical minerals & battery supply chain",
+  "Defence-adjacent capability",
+  "Digital health",
+  "Education & skills export",
+  "Financial services & regulation",
+  "Indigenous economy",
+  "Infrastructure & construction",
+  "Marine & ocean economy",
+  "Medical devices & diagnostics",
+  "Mental health & neuroscience",
+  "Mining & resources",
+  "Quantum technology",
+  "Semiconductors & microelectronics",
+  "Sovereign compute & cyber",
+  "Space & advanced instrumentation",
+  "Sports science",
+  "Water & environment technology"
+ ],
+ "sizeDefs": {
+  "S": {
+   "turnover": "under A$1 billion/year",
+   "reading": "too small to move the national needle - filtered out"
+  },
+  "M": {
+   "turnover": "about A$1-5 billion/year",
+   "reading": "moderate; included where strategically connected"
+  },
+  "L": {
+   "turnover": "about A$5-15 billion/year",
+   "reading": "a substantial national opportunity"
+  },
+  "L→XL": {
+   "turnover": "straddles L/XL boundary",
+   "reading": "nan"
+  },
+  "XL": {
+   "turnover": "above A$15 billion/year",
+   "reading": "the largest, economy-shaping prizes"
+  }
+ },
+ "archetypes": {
+  "111": {
+   "name": "Scale",
+   "text": "Emerging research, existing industrial capability and global demand all register. This is the only combination where the case does not depend on fixing something first."
+  },
+  "110": {
+   "name": "Hold and watch",
+   "text": "Research is emerging and the industrial base exists, but the demand signal has not arrived. Capability is worth maintaining; capital deployment is not yet justified by the pull."
+  },
+  "101": {
+   "name": "Build the base",
+   "text": "Research is emerging and demand exists, but the industrial and IP base does not. Value will be captured offshore unless the capability gap closes first."
+  },
+  "100": {
+   "name": "Early stage",
+   "text": "Research is emerging on its own. Neither industry structure nor demand supports investment yet. Monitor rather than fund."
+  },
+  "011": {
+   "name": "Commercialise now",
+   "text": "Industrial capability and demand are both present, but research is not emerging. The window depends on existing assets, not on new discovery."
+  },
+  "010": {
+   "name": "Defend",
+   "text": "An industrial base exists without emerging research or demand growth. The question is retention, not expansion."
+  },
+  "001": {
+   "name": "Partner or import",
+   "text": "Demand exists with no domestic research or industrial base behind it. Meeting it locally means building from nothing."
+  },
+  "000": {
+   "name": "No current case",
+   "text": "None of the three signals registers. Included for completeness and to show what the screen excluded."
+  }
+ }
+}

@@ -8,7 +8,7 @@ const nextConfig: NextConfig = {
   output: "export",
   outputFileTracingRoot: __dirname,
   images: { unoptimized: true },
-  // Static hosts serve /cluster/foo/index.html, so ask Next for that shape.
+  // Static hosts serve /unit/foo/index.html, so ask Next for that shape.
   trailingSlash: true,
   eslint: {
     // Linting is its own CI job; running it again inside `next build` just

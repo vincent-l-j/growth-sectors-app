@@ -155,6 +155,129 @@ DEFINITIONS = {
 "Latin American history and culture": "Latin American history, culture and cultural production.",
 }
 
+# Definitions for the rows of 'Opportunities-SizeOfPrize' that are not domains and
+# so have no entry above: the 19 grouped opportunities and the 9 wider-set rows.
+#
+# These describe Australian market structure rather than a research area, because
+# that is what this layer of the workbook is: what would be sold, and to whom.
+# THEY ARE DRAFTS on the same terms as everything else in this file.
+UNIT_DEFINITIONS = {
+# --- the 19 opportunities -----------------------------------------------------
+"Critical minerals & green metals":
+    "Extraction, refining and midstream processing of battery and critical minerals, plus "
+    "green metal production. End markets include cell and cathode manufacturers, grid-scale "
+    "storage integrators and offshore refiners seeking non-concentrated supply.",
+"Preventive & metabolic health":
+    "Population-scale prevention: nutrition and activity programs, weight-management services "
+    "and metabolic risk screening. Buyers include health departments, primary care networks, "
+    "insurers and employers.",
+"Health economics, HTA & digital health":
+    "Health technology assessment, cost-effectiveness modelling, outcomes measurement and the "
+    "digital systems that collect it. End markets include reimbursement agencies, hospital "
+    "networks, pharmaceutical and device firms, and overseas health ministries.",
+"Vaccines, infectious disease & RNA biologics":
+    "RNA and protein therapeutics, vaccine development and the fill-finish and biologics "
+    "manufacturing behind them. Buyers include national immunisation programs, global vaccine "
+    "purchasers and pharmaceutical partners.",
+"Education export & edtech":
+    "International education delivery, curriculum and assessment services, and the platforms "
+    "that carry them. End markets include overseas students and institutions, education "
+    "ministries and corporate training buyers.",
+"Applied AI, edge computing & language tech":
+    "Applied machine learning, on-device and edge inference, and language and text analytics. "
+    "Buyers include industrial operators, government agencies, defence and software vendors "
+    "embedding the capability in their own products.",
+"Neuroscience, brain health & neurotech":
+    "Brain health services, neurological therapeutics and neural interface devices. End markets "
+    "include hospital neurology and psychiatry services, device manufacturers and clinical "
+    "trial sponsors.",
+"Energy systems, microgrids & grid edge":
+    "Microgrid design and control, distributed energy resource orchestration and grid-edge "
+    "hardware and software. Buyers include network operators, remote and island communities, "
+    "mining operations and commercial energy users.",
+"Premium agrifood, food science & nutraceuticals":
+    "Premium protein and produce, food processing and formulation, and nutraceutical "
+    "manufacture. End markets include export food buyers in Asia, retail brand owners and "
+    "supplement manufacturers.",
+"Ophthalmic & precision medical devices":
+    "Ophthalmic diagnostics and treatment devices and adjacent precision medical instruments. "
+    "Buyers include ophthalmology and optometry practices, hospital procurement and global "
+    "device distributors.",
+"Sports science, performance & MSK health":
+    "Athlete performance and load monitoring, injury prevention and musculoskeletal "
+    "rehabilitation services and devices. End markets include professional sporting "
+    "organisations, defence, insurers and allied health providers.",
+"Space science & advanced instrumentation":
+    "Space and astronomical instrumentation, precision optics and sensing payloads. Buyers "
+    "include space agencies, satellite operators, defence primes and research infrastructure "
+    "programs.",
+"Responsible AI & information integrity":
+    "AI assurance, content provenance, misinformation analysis and the governance services "
+    "around them. End markets include platforms, regulators, electoral and public "
+    "broadcasters, and enterprises facing AI compliance obligations.",
+"Environmental, climate & marine science":
+    "Environmental and marine monitoring, blue-carbon and offset verification, and "
+    "consultancy for sustainable fisheries and coastal management. Buyers include coastal "
+    "governments, conservation finance vehicles, resource operators and development agencies.",
+"Climate-adaptation, disaster-resilience & liveability":
+    "Hazard modelling, resilience planning, emergency response systems and urban heat and "
+    "green-space work. End markets include state and local government, insurers, utilities and "
+    "infrastructure owners.",
+"Indigenous health & community-controlled services":
+    "Community-controlled health and social service delivery, workforce development and "
+    "culturally governed data and evaluation. Buyers include Commonwealth and state health "
+    "programs, land councils and philanthropic funders.",
+"Stroke & neurovascular-intervention technology":
+    "Acute stroke imaging, thrombectomy devices and the service models around time-critical "
+    "intervention. End markets include hospital neurointervention units, device manufacturers "
+    "and health systems building stroke networks.",
+"Vector-borne disease control & diagnostics":
+    "Vector surveillance and biocontrol, arbovirus diagnostics and outbreak response services. "
+    "Buyers include public health agencies in Australia and the Indo-Pacific, multilateral "
+    "health programs and agricultural biosecurity bodies.",
+"HIV prevention, therapeutics & response":
+    "HIV prevention programs, therapeutics and the epidemiology and service design behind "
+    "them. End markets include national HIV programs, global health funders and clinical "
+    "networks in the region.",
+
+# --- the 9 wider-set rows (named by the source, never pillar-scored) ----------
+"Mining equipment, technology & specialised machinery":
+    "Mining equipment, technology and services: automation, processing plant and specialised "
+    "machinery. End markets include domestic and overseas mine operators and their contractors.",
+"Data centres & sovereign compute":
+    "Data centre capacity, sovereign cloud and compute for AI workloads, including the power "
+    "and cooling supply chain. Buyers include government, regulated industries and AI "
+    "developers with data-residency requirements.",
+"Agetech & aged-care technology":
+    "Technology and services for ageing in place and residential aged care: monitoring, care "
+    "coordination and assistive devices. Buyers include aged-care providers, insurers and "
+    "families, with the Commonwealth as the dominant funder.",
+"Critical-minerals & battery recycling / urban mining":
+    "Battery and e-waste recycling, black-mass processing and recovery of critical minerals "
+    "from used product streams. End markets include cell manufacturers, refiners and producer "
+    "responsibility schemes.",
+"Scientific instruments & advanced/nano-materials":
+    "Scientific instrumentation and advanced and nanostructured materials production. Buyers "
+    "include research institutions, semiconductor and photonics manufacturers, and industrial "
+    "process operators.",
+"Screen, creative-tech & video games":
+    "Screen production, post and visual effects, games development and the creative technology "
+    "around them. End markets include global studios and publishers, streaming platforms and "
+    "advertisers.",
+"RegTech":
+    "Regulatory technology: compliance automation, reporting, monitoring and financial crime "
+    "detection. Buyers include banks and insurers, regulated corporates and regulators "
+    "themselves.",
+"Biosecurity technology & services":
+    "Border and agricultural biosecurity: detection, surveillance, traceability and response "
+    "services. End markets include agricultural exporters, biosecurity agencies and regional "
+    "governments.",
+"Carbon capture & storage and geothermal":
+    "Carbon capture, transport and geological storage, plus geothermal energy development. "
+    "Buyers include emissions-intensive industry, oil and gas operators repurposing "
+    "reservoirs, and offset purchasers.",
+}
+
 # Cross-cutting themes. A theme is not a cluster; it spans several.
 # Used only for search matching, and shown as tags on each card.
 THEMES = {

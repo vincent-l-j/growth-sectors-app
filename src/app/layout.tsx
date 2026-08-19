@@ -1,30 +1,14 @@
 import type { Metadata } from "next";
-import { Fraunces, IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
 import { content } from "@/lib/content";
 import { dataset } from "@/lib/data";
 import "./globals.css";
 
-// next/font self-hosts these at build time, so the static export has no runtime
-// dependency on fonts.googleapis.com and no flash of fallback text.
-const sans = IBM_Plex_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-sans",
-  display: "swap",
-});
-const mono = IBM_Plex_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500"],
-  variable: "--font-mono",
-  display: "swap",
-});
-const display = Fraunces({
-  subsets: ["latin"],
-  weight: ["400", "600"],
-  variable: "--font-display",
-  display: "swap",
-});
-
+/**
+ * No web fonts. The design this implements is a plain system sans throughout —
+ * no serif display face, no monospace figures — so loading three Google faces
+ * would cost bytes to look less like the target. `font-variant-numeric:
+ * tabular-nums` in globals.css does the column alignment the monospace was for.
+ */
 export const metadata: Metadata = {
   title: { default: content.title, template: `%s · ${content.title}` },
   description: content.tagline,
@@ -33,7 +17,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-AU" className={`${sans.variable} ${mono.variable} ${display.variable}`}>
+    <html lang="en-AU">
       <body>
         {children}
         <footer className="footer">

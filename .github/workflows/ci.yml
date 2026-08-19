@@ -76,8 +76,8 @@ jobs:
           cache: npm
       - run: npm ci
       # This is the same command App Platform runs, so a green build here means
-      # the deploy will not fail on a compile error. `next/font/google` fetches
-      # typefaces at build time, so this step needs egress to fonts.googleapis.com.
+      # the deploy will not fail on a compile error. No network egress is needed:
+      # the design uses a system font stack, so nothing is fetched at build time.
       - run: npm run build
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
