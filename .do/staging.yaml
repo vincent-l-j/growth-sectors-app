@@ -1,26 +1,23 @@
-# DigitalOcean App Platform spec — staging.
-#
-# This app is a static export. There is no backend service, no database and no
-# secrets, so this spec is far shorter than the sample it was modelled on.
-# Nothing here is sensitive, which is why it is safe to keep in the repo and
-# pass with app_spec_location so the console cannot drift from it.
+ingress:
+  rules:
+  - component:
+      name: web
+    match:
+      path:
+        prefix: /
 name: future-growth-staging
 region: syd
-
-# No custom domain: staging uses the default *.ondigitalocean.app URL.
-
 static_sites:
-  - name: web
-    github:
-      repo: vincent-l-j/growth-sectors-app
-      branch: develop
-      # GitHub Actions triggers the deploy so it can gate on CI first.
-      deploy_on_push: false
-    source_dir: /
-    build_command: npm ci && npm run build
-    # `output: "export"` in next.config.ts writes here, not to .next.
-    output_dir: out
-    catchall_document: 404.html
-    index_document: index.html
-    routes:
-      - path: /
+- build_command: npm ci && npm run build
+  catchall_document: 404.html
+  envs:
+  - key: NODE_ENV
+    scope: BUILD_TIME
+    value: production
+  github:
+    branch: develop
+    repo: vincent-l-j/growth-sectors-app
+  index_document: index.html
+  name: web
+  output_dir: out
+  source_dir: /
