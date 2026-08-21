@@ -12,7 +12,7 @@ region: syd
 static_sites:
   - name: web
     github:
-      repo: your-org/future-growth-sectors
+      repo: vincent-l-j/growth-sectors-app
       branch: develop
       # GitHub Actions triggers the deploy so it can gate on CI first.
       deploy_on_push: false
